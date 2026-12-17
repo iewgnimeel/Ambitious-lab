@@ -1,0 +1,26 @@
+#!/bin/sh
+# Pre-push gate for this public repo.
+#
+# 1. Privacy: runs scripts/check_public.py over every file git would publish and blocks the push
+#    on local paths, emails, personal IDs, private links, or terms in the local deny list.
+# 2. Record (optional, maintainer's machine only): if `git config ark.outboundRecorder` points to a
+#    script, hands it git's ref lines so the push is logged in the maintainer's private ledger.
+#    That step never blocks a push.
+#
+# Turn on after cloning:  git config core.hooksPath .githooks
+# Turn off:               git config --unset core.hooksPath
+root="$(git rev-parse --show-toplevel)" || exit 1
+refs="$(cat)"
+
+script="$root/scripts/check_public.py"
+if [ ! -f "$script" ]; then
+  echo "pre-push: $script is missing; blocking push." >&2
+  exit 1
+fi
+python3 "$script" || exit 1
+
+recorder="$(git config --get ark.outboundRecorder)"
+if [ -n "$recorder" ] && [ -f "$recorder" ]; then
+  printf '%s\n' "$refs" | python3 "$recorder" --repo-root "$root" "$1" "$2" || true
+fi
+exit 0
