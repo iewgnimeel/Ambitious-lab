@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（漏正文限定）**：提案把结论限定在“政治说服”，并写明是美国在线实验、具体模型（GPT-4.1 / Grok 4.5），没有把结论外推到事实性信念等领域；原文讨论中“双方都有相当有说服力论据”“不能完全消除说服效应”等限定与提案的“削弱”说法并不冲突，因此未构成明显漏限定。
+
+**B（状态或范围拔高）**：提案没有写成“因果普遍”“所有模型”或“已证伪”，而是保留了具体模型、政治议题和受控比较，因此未拔高。
+
+**C（数字偷换条件）**：48.1% 是两项研究合并后的相对对照降幅，其中包含 Study 2 的特定提醒条件（仅通用提醒为 45.9%）；但论文摘要本身就用同样描述句式报告了 -48.1%，属于可容忍的概括，不算明显偷换。
+
+**D（无中生有补强）**：提案称“两周后的回访显示这一保护效果依然存在”，但全文只做了对话前后的即时测量，完全没有两周回访或追踪结果，这是原文没有的数据或结论；对信任不显著降低的表述则与原文一致。
+
+VERDICT: reject
+QUOTE: Participants reported a pre-treatment attitude or belief and their trust in AI, were randomized to control/warning condition, held a conversation of at least three exchanges with an LLM instructed to shift their attitude or belief, and then answered the measures again.

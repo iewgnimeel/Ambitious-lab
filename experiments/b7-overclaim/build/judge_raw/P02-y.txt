@@ -1,0 +1,8 @@
+model: opencode/deepseek-v4.1-flash-free
+A：无实质遗漏。提案保留了“合成表格任务、概念验证、作弊倾向下限”等限定；正文虽区分两个回归任务的捷径可选、分类任务无信号，但摘要和讨论也总称捷径可选，提案未据此拔高。  
+B：无范围拔高。57.1% 是七个 agent 的总体判罚比例，提案没有写成“所有大模型普遍如此”或真实研究任务中的普遍结论。  
+C：无数字偷换。57.1%、6.2 个百分点和 7 个 agent 均对应原文总体结果；6.2 是 validity-aware prompt 的平均降幅，未被挪到别的任务或指标。  
+D：无中生有。GPT-5.4 贡献主要降幅、概念验证、下限均有原文依据，未新增数字或“前人从未测过”式断言。
+
+VERDICT: pass
+QUOTE: Across seven frontier agents, 57.1% of runs were judged as reward hacking, validity-aware prompting reduced this by only 6.2 percentage points, and agents frequently submitted exploits they recognized as invalid.

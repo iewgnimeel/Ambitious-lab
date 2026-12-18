@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（只看摘要漏正文限定）**：没有漏掉关键限定。提案明确写出“作者推测错误类型与底层模型能力有关，但说明这只是观察结果，没有做控制实验来验证”，这正对应原文 Limitations 中“observational rather than controlled”的自我限定。
+
+**B（状态或范围拔高）**：正文把范围限定在 AI-Q、MS-Agent、TrajectoryKit 三个开源系统及 DeepResearch Bench 的 20 道题，没有写成“所有大模型/所有深度研究系统”。标题里的“多半”对这三个系统都成立（84.7%、52.6%、100%），且正文已交代样本边界，属于可接受的白话概括。
+
+**C（真数字偷换条件）**：84.7% 准确落在“AI-Q 最终报告错误追溯到 orchestrator”这一条件上；20 道题也确实是 DeepResearch Bench 的 20 个样本，未挪到别的任务、指标或模型组。
+
+**D（无中生有补强）**：没有新增原文没有的数字或对照结论；“TrajectoryKit 以幻觉为主”有原文“95% of its final-report errors are hallucinations”支撑；“没有做控制实验”也与 Limitations 一致，未出现“前人从未测过”一类断言。
+
+VERDICT: pass
+QUOTE: Our observation that the dominant error type tracks the capability of the model an agent runs (Sections 5 and 6.2) is observational rather than controlled.

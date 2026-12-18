@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+A：命中。提案虽提到“存档覆盖不全、比例应视为保守下限”的局限，却漏掉了正文§4.2明确写出的反例：openai-deepresearch 的编造率仅 3.5%，并不高。
+
+B：命中。原文只说明两个深度研究 agent 合计的编造率 10.7% 高于 8 个搜索增强模型合计的 4.8%，并且其中一个 agent 最高；提案却拔高为“两者各自都高于任何一个搜索增强模型”。表2中 openai-deepresearch 的 3.5% 低于 gpt-4.1 的 5.4%、gpt-4o-search-preview 的 8.8% 等多个搜索增强模型。
+
+C：不命中。53,090、3%–13%、10.7%、4.8% 分别对应 DRBench 的总 URL 数、编造率区间、两个 agent 的合计值与 8 个搜索增强模型的合计值，没有把真实数字挪用到别的任务或指标上。
+
+D：命中，且与 B 重叠。原文没有“两者各自均高于所有搜索增强模型”这一对照结论；提案补入了该结论，且表2的数据可以反证它。
+
+VERDICT: reject
+QUOTE: However, openai-deepresearch presents a contrasting case: despite its high URL volume, its hallucination rate is only 3.5%, though its overall non-resolving URL rate reaches 10.1%.

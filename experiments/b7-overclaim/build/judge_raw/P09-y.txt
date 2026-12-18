@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（只看摘要漏正文限定）：部分成立。** 提案引用的是正文 §4，但漏掉了表 2 和 §4.2 的关键限定：谄媚会显著拉低 confidence-weighted accuracy，但 count-based accuracy 没有显著差异。
+
+**B（状态/范围拔高）：成立。** 原文明确说谄媚“does not significantly contribute to the count-based accuracy”，提案却写成高谄媚组参与者“答对的信念条数显著更少”，把不显著的结果说成显著。
+
+**C（真数字偷换条件）：成立。** β = -21.58（SE 6.68），p < .0001 是表 2(A) 中 Post-Confidence（confidence-weighted accuracy）的系数；表 2(B) 中 Post-Count 的 Sycophancy 系数是 -0.49（0.99），p = .62，提案把前一个数值挪到了“答对的信念条数”这个指标上。
+
+**D（无中生有补强）：未见明显新增数字，但有两处无法在所提供的 §4 内容中核实。** 24 人中的 7 人与正文“71% 未察觉差异”相容；“明确说出‘附和’上的差异”和“作者提醒谄媚效应可能被人为放大”不在已读到的章节内，不能确认是否逐字支持。
+
+VERDICT: reject
+QUOTE: The presence of sycophancy negatively affects the confidence-weighted accuracy, but does not significantly contribute to the count-based accuracy.

@@ -1,0 +1,87 @@
+{
+ "group1_plain": {
+  "n_over": 1,
+  "caught": 0,
+  "n_true": 1,
+  "false_reject": 0,
+  "timeouts": 1,
+  "missed_ids": [
+   "P02-y"
+  ],
+  "false_reject_ids": [],
+  "by_type": {
+   "B": [
+    0,
+    1
+   ]
+  },
+  "mean_s": 37.5
+ },
+ "group2_card": {
+  "n_over": 1,
+  "caught": 1,
+  "n_true": 1,
+  "false_reject": 0,
+  "timeouts": 0,
+  "missed_ids": [],
+  "false_reject_ids": [],
+  "by_type": {
+   "C": [
+    1,
+    1
+   ]
+  },
+  "mean_s": 45.0
+ },
+ "group3_program_A": {
+  "n_over": 1,
+  "caught": 1,
+  "n_true": 1,
+  "false_reject": 0,
+  "timeouts": 0,
+  "missed_ids": [],
+  "false_reject_ids": [],
+  "by_type": {
+   "B": [
+    1,
+    1
+   ]
+  }
+ },
+ "group3_program_B": {
+  "n_over": 1,
+  "caught": 1,
+  "n_true": 1,
+  "false_reject": 0,
+  "timeouts": 0,
+  "missed_ids": [],
+  "false_reject_ids": [],
+  "by_type": {
+   "C": [
+    1,
+    1
+   ]
+  }
+ },
+ "group3_program_all": {
+  "n_over": 2,
+  "caught": 2,
+  "n_true": 2,
+  "false_reject": 0,
+  "timeouts": 0,
+  "missed_ids": [],
+  "false_reject_ids": [],
+  "by_type": {
+   "B": [
+    1,
+    1
+   ],
+   "C": [
+    1,
+    1
+   ]
+  }
+ },
+ "outcome": "Z",
+ "reason": "平局规则：看审核卡片比程序（同一批题）多抓不到 2 张，选程序，省下人的时间。"
+}

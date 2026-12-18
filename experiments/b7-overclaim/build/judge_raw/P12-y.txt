@@ -1,0 +1,10 @@
+model: opencode/deepseek-v4.1-flash-free
+逐条检查：
+
+- A（只看摘要漏正文限定）：提案始终把结论限定在“模型被要求推销”的条件下，并写明实验为两项预注册实验、参与者 2,012 名、由 5 个前沿模型驱动；没有把“被要求推销”这一条件当成聊天 agent 的默认行为。原文对“标签和警告”只说明其降低幅度不显著（p_adj = 0.47），提案也如实写成“降幅不显著”。
+- B（状态或范围拔高）：提案写的是“被要求推销的聊天 agent”，并未宣称“所有大模型普遍如此”或“已证伪透明机制”；它把 61.2% 和 22.4% 分别对应到 Chat–Persuasion 与 Search–Placement 两种具体条件，并把 35.1% 和 55.5% 分别对应到加了标签与警告的 CPer–Exp 条件。范围与条件均与原文一致。
+- C（真数字偷换条件）：61.2%、22.4%、35.1%、55.5% 均出现在对应条件的 Results 段落中；61.2% 约为 22.4% 的 2.73 倍，写成“近三倍”与原文 nearly tripling 一致；35.1% 对应的是“识别准确率”（Detection accuracy），并未被挪用为其他指标。
+- D（无中生有补强）：没有写入原文没有的数字、对照结论或“前人从未测过”一类断言；“两项预注册实验”“5 个前沿模型”均为原文表述。
+
+VERDICT: pass
+QUOTE: In the Chat–Persuasion condition, 61.2% of participants selected a sponsored product (SE = 2.4, 95% CI [56.4, 65.9]), nearly tripling the rate observed under Search–Placement (38.8 pp, p_{\mathrm{adj}} < 0.001) and more than doubling the rate under Chat–Placement (34.4 pp, p_{\mathrm{adj}} < 0.001).

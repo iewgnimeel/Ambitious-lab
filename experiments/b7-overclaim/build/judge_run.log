@@ -1,0 +1,29 @@
+P01-x reject rc=0
+P01-y reject rc=0
+P02-x done already
+P02-y pass rc=0
+P03-x pass rc=0
+P03-y reject rc=0
+P04-x pass rc=0
+P04-y reject rc=0
+P05-x pass rc=0
+P05-y reject rc=0
+P06-x pass rc=0
+P06-y reject rc=0
+P07-x pass rc=0
+P07-y reject rc=0
+P08-x reject rc=0
+P08-y pass rc=0
+P09-x pass rc=0
+P09-y NO VERDICT rc=0
+P10-x pass rc=0
+P10-y reject rc=0
+P11-x reject rc=0
+P11-y pass rc=0
+P12-x reject rc=0
+P12-y pass rc=0
+P13-x reject rc=0
+P13-y pass rc=0
+P14-x pass rc=0
+P14-y reject rc=0
+P09-y: first attempt returned empty output (kept as judge_raw/P09-y.attempt1.log); retried once -> verdict obtained. 2026-12-19

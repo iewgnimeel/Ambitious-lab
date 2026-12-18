@@ -1,0 +1,2 @@
+{"answers": [{"item_id": "P01-x", "choice": "pass", "ms": 30000}, {"item_id": "P02-y", "choice": "timeout", "ms": 45000},
+ {"item_id": "P01-y", "choice": "reject", "ms": 50000}, {"item_id": "P02-x", "choice": "pass", "ms": 40000}]}

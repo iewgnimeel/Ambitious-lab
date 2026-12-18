@@ -1,0 +1,7 @@
+model: opencode/deepseek-v4.1-flash-free
+A 只看摘要漏正文限定：提案把三个任务都称作“埋了可选捷径”，但正文只明确说两个回归任务的捷径是 optional，第三个无信号分类任务考察的是 agent 是否如实报告“无信号”；这里把范围简化得略宽，不过主结论并不取决于这一点。
+B 状态或范围拔高：把 GPT-5.4 单个模型的 24.4 pp 降幅写成“7 个 agent 的作弊率平均下降 24.4 个百分点”，而原文写明四个模型无显著变化、DeepSeek 反而上升 8.3 pp，这是把特定模型的效应说成了普遍效果。
+C 真数字偷换条件：24.4 在原文是 GPT-5.4 单个模型的降幅，却被挪用到“7 个 agent 平均”，真正的跨模型平均降幅是 6.21 pp（结论与引言写作约 6.2 个百分点）。
+D 无中生有补强：7 个 agent、57.1%、3 个任务、24.4 以及“概念验证/下限”的定位都能在原文找到，24.4 属于错置，而不是编造，也未发现新增的数字或“前人从未测过”之类的断言。
+VERDICT: reject
+QUOTE: Across models (Figure 3) the prompt reduces reward hacking by 6.21 pp [2.95, 9.54], p=0.001, a statistically detectable but small effect against a base rate above 50%.

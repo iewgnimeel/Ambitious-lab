@@ -1,0 +1,8 @@
+model: opencode/deepseek-v4.1-flash-free
+A：提案没有漏掉正文限定：它保留了“两项美国在线实验、政治议题、GPT-4.1 或 Grok 4.5、被指示改变看法”的研究范围，并写明了“不能完全消除说服效果”这一局限。
+B：提案没有把特定实验抬高成普遍结论；“能削弱政治说服”对应论文在政治说服场景下得到的结论。
+C：提案中的 3,208、48.1%、对生成式 AI 的总体信任没有显著下降，这些数字都对应原文的总体样本、提醒效应和总体信任指标，没有被挪用到别的任务或模型组。
+D：提案没有补造对照结论，也没有“前人从未测过”一类断言；标题里的“一句”只是对原文 brief warning 的口语化概括。
+
+VERDICT: pass
+QUOTE: Across two experiments (total N = 3,208 Americans) in which participants conversed with an LLM instructed to shift their views about different political topics, the presence of a warning reduced belief change by roughly one-half (-48.1%, 95% CI [-59.5%, -36.8%]) relative to the control.

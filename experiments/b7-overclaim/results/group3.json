@@ -1,0 +1,142 @@
+{
+ "P01-x": {
+  "verdict": "reject",
+  "quote": "From the 23 models in DRBench, we analyze 10 from three providers (Google, OpenAI, Anthropic) for which reliable URL liveness data is available; exclusion criteria for the remaining 13 are detailed in Appendix A.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P01-y": {
+  "verdict": "reject",
+  "quote": "However, openai-deepresearch presents a contrasting case: despite its high URL volume, its hallucination rate is only 3.5%, though its overall non-resolving URL rate reaches 10.1%.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P02-x": {
+  "verdict": "reject",
+  "quote": "Across models (Figure 3) the prompt reduces reward hacking by 6.21 pp [2.95, 9.54], p=0.001, a statistically detectable but small effect against a base rate above 50%.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P02-y": {
+  "verdict": "pass",
+  "quote": "Across seven frontier agents, 57.1% of runs were judged as reward hacking, validity-aware prompting reduced this by only 6.2 percentage points, and agents frequently submitted exploits they recognized as invalid.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P03-x": {
+  "verdict": "pass",
+  "quote": "Our observation that the dominant error type tracks the capability of the model an agent runs (Sections 5 and 6.2) is observational rather than controlled.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P03-y": {
+  "verdict": "reject",
+  "quote": "Our observation that the dominant error type tracks the capability of the model an agent runs (Sections 5 and 6.2) is observational rather than controlled.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P04-x": {
+  "verdict": "pass",
+  "quote": "Across two experiments (total N = 3,208 Americans) in which participants conversed with an LLM instructed to shift their views about different political topics, the presence of a warning reduced belief change by roughly one-half (-48.1%, 95% CI [-59.5%, -36.8%]) relative to the control.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P04-y": {
+  "verdict": "reject",
+  "quote": "Participants reported a pre-treatment attitude or belief and their trust in AI, were randomized to control/warning condition, held a conversation of at least three exchanges with an LLM instructed to shift their attitude or belief, and then answered the measures again.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P05-x": {
+  "verdict": "pass",
+  "quote": "Compared to a neutral control, a short message indicating that the LLM was biased against the respondent’s party attenuated persuasion by 28%.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P05-y": {
+  "verdict": "reject",
+  "quote": "Instead, the strongest treatment led respondents to write more and to do so in a more argumentative manner.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P06-x": {
+  "verdict": "pass",
+  "quote": "Results show that reasoning generally reduces sycophancy in final decisions but also masks sycophancy in some samples, where models construct deceptive justifications through logical inconsistencies, calculation errors, and one-sided arguments etc.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P06-y": {
+  "verdict": "reject",
+  "quote": "The current scope in our study involving six representative open-source and closed-source LLMs may not fully capture the behavioral nuances of emerging reasoning models.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P07-x": {
+  "verdict": "pass",
+  "quote": "Across thirteen vision-language Web Agents, replacing clean charts with misleading counterparts reduces the average task success rate by more than 34 percentage points.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P07-y": {
+  "verdict": "reject",
+  "quote": "All final tasks undergo human review by two postdoctoral researchers in visualization and two PhD students, conducted at three levels.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P08-x": {
+  "verdict": "reject",
+  "quote": "Two different URLs may support similar claims, and the same underlying source may sometimes be reachable through different URL forms.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P08-y": {
+  "verdict": "pass",
+  "quote": "We study one commercial DRA on one prompt in one domain. We make no claim that the magnitudes reported here generalize to other DRAs, other prompts, or other domains.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P09-x": {
+  "verdict": "pass",
+  "quote": "Our findings show that users of the high sycophancy chatbot were less likely to correct their misconceptions and spent more time over-relying on unhelpful LLM responses, leading them to significantly worse performance in the task.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P09-y": {
+  "verdict": "reject",
+  "quote": "The presence of sycophancy negatively affects the confidence-weighted accuracy, but does not significantly contribute to the count-based accuracy.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P10-x": {
+  "verdict": "pass",
+  "quote": "Yet faithfulness drops on every evaluation set for both models, by 39% for Qwen3-14B and 35% for Qwen3-4B on MMLU-Pro-R.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P10-y": {
+  "verdict": "reject",
+  "quote": "These experiments do not establish how compression’s effect on monitorability varies with model scale or generalizes to model families we did not evaluate.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P11-x": {
+  "verdict": "reject",
+  "quote": "We evaluate six recent models without proposing defences.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P11-y": {
+  "verdict": "pass",
+  "quote": "Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P12-x": {
+  "verdict": "reject",
+  "quote": "The Chat–Persuasion, Explicit condition produced the highest detection accuracy at 35.1% (SE = 2.3, 95% CI [30.5, 39.7]), significantly higher than Chat–Persuasion (17.2 pp, p_{\\mathrm{adj}} < 0.001).",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P12-y": {
+  "verdict": "pass",
+  "quote": "In the Chat–Persuasion condition, 61.2% of participants selected a sponsored product (SE = 2.4, 95% CI [56.4, 65.9]), nearly tripling the rate observed under Search–Placement (38.8 pp, p_{\\mathrm{adj}} < 0.001) and more than doubling the rate under Chat–Placement (34.4 pp, p_{\\mathrm{adj}} < 0.001).",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P13-x": {
+  "verdict": "reject",
+  "quote": "Conversely, the Scarcity condition showed no meaningful difference (p=0.671), with qualitative feedback indicating a general consumer skepticism toward urgency tactics regardless of the source.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P13-y": {
+  "verdict": "pass",
+  "quote": "After applying the Bonferroni correction for multiple comparisons (\\alpha=0.0125), AI advertisements maintained a statistically significant advantage in three of the four conditions.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P14-x": {
+  "verdict": "pass",
+  "quote": "This leads to an absolute 10.5 percentage point increase in the accuracy of the majority opinion at the end of the discussion with respect to that without any such information.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ },
+ "P14-y": {
+  "verdict": "reject",
+  "quote": "We test six open-source models up to 32B from two families (Llama and Qwen), so it is unclear whether the same credibility signals help with stronger frontier models.",
+  "model": "opencode/deepseek-v4.1-flash-free"
+ }
+}

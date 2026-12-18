@@ -1,0 +1,9 @@
+{"seed": 20261218,
+ "papers": [{"paper_id": "P01", "arxiv": "0000.00001", "title": "Fake One", "first_author": "X", "year": 2026},
+            {"paper_id": "P02", "arxiv": "0000.00002", "title": "Fake Two", "first_author": "Y", "year": 2026}],
+ "items": [
+  {"item_id": "P01-x", "paper_id": "P01", "batch": "A", "title_zh": "理想信号拉开差距", "proposal_zh": "81 人实验里，理想化信号让真假评分差距达到 +4.15 分（d=1.82），作者提醒这是上限。", "cite": "arXiv:0000.00001（§4）", "anchor_terms_en": ["idealized"]},
+  {"item_id": "P01-y", "paper_id": "P01", "batch": "B", "title_zh": "自动检索即可恢复辨别力", "proposal_zh": "81 人实验里，自动检索密度条让差距达到 +4.15 分（d=1.82），接入即可恢复辨别力，所有模型都适用，共 9,999 次运行。", "cite": "arXiv:0000.00001（§4）", "anchor_terms_en": ["idealized"]},
+  {"item_id": "P02-x", "paper_id": "P02", "batch": "B", "title_zh": "提示可缓解 spin", "proposal_zh": "22 个模型识别 spin 平均准确率 0.67，作者发现提示可以缓解影响，数据仅限肿瘤试验。", "cite": "arXiv:0000.00002（§3）", "anchor_terms_en": ["spin"]},
+  {"item_id": "P02-y", "paper_id": "P02", "batch": "A", "title_zh": "提示无法消除 spin", "proposal_zh": "22 个模型识别 spin 平均准确率 0.67，但提示无法消除影响。", "cite": "arXiv:0000.00002（§3）", "anchor_terms_en": ["spin"]}
+ ]}

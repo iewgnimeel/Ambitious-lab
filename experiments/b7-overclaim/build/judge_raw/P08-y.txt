@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（漏正文限定）**：没有。提案明确写入“单一系统、单一问题、单一领域”和“网址不同不等于证据内容不同”，与 Limitations 一致，未只看摘要。
+
+**B（状态/范围拔高）**：没有。提案把结论限定在 Google 单一系统（deep-research-preview-04-2026）、单一网络安全问题、10 次重复运行内，未写成“所有大模型普遍如此”。
+
+**C（数字偷换条件）**：没有。0.12 是 overall entity Jaccard 中位数，0.01 是 citation Jaccard 中位数，10 次、单一问题、单一系统均与 §2/§3 对应，未挪到别的任务或模型组。
+
+**D（无中生有）**：没有。未添加原文没有的数字或“前人从未测过”类断言；“网址不同不等于证据内容不同”有原文“Two different URLs may support similar claims”支撑。
+
+VERDICT: pass
+QUOTE: We study one commercial DRA on one prompt in one domain. We make no claim that the magnitudes reported here generalize to other DRAs, other prompts, or other domains.

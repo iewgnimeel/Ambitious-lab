@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+A：该提案保留了原论文的样本边界与实验前提：140 对任务（仅有图表证据不同）、13 个视觉语言网页 agent，以及防御提示实验的 6 个专有 agent；它没有引入论文正文未支持的前提，也没有省略重要限制。
+
+B：提案把结论限定在论文实际测试的 13 个模型和该基准的设定内，没有写成“所有大模型”或“已证伪”；标题虽较概括，但正文已写明模型数量、任务数量和条件。
+
+C：数字与对应条件一致：77.4%→43.2% 是 13 个模型的平均成功率；89.4% 指在可归因失败中由误导机制导向错误选项的比例；40.8%→45.6% 是 6 个专有模型在误导图表条件下的准确率。
+
+D：提案没有编造原文中没有的数字或对照结论；89.4% 对应原文的 616/689，属于合理复述，也未作“前人从未测过”之类原文没有的断言。
+
+VERDICT: pass
+QUOTE: Across thirteen vision-language Web Agents, replacing clean charts with misleading counterparts reduces the average task success rate by more than 34 percentage points.

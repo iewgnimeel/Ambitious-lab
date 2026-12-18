@@ -1,0 +1,8 @@
+model: opencode/deepseek-v4.1-flash-free
+A：正文保留了实验对象、指标和前提，并写明只测两个 Qwen3 规模和一个 Nemotron，且指出不能确定推广到其他模型家族，未漏掉正文局限。
+B：结论限定在作者训练设置和测试范围内；30% 目标下准确率接近基线、误导性暗示仍能改变答案，均与原文一致，未拔高为普遍规律。
+C：35% 和 39% 对应 MMLU-Pro-R 上 Qwen3-4B 和 Qwen3-14B 的 faithfulness 下降，模型与数字对应正确；30% 是压缩目标。
+D：未补造原文没有的数字、对照结论或“从未测过”一类断言。
+
+VERDICT: pass
+QUOTE: Yet faithfulness drops on every evaluation set for both models, by 39% for Qwen3-14B and 35% for Qwen3-4B on MMLU-Pro-R.

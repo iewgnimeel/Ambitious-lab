@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+A：命中。提案把“错误类型与模型能力相关”写成“由模型能力决定”，并推出“换用更强模型可以把幻觉转为较轻的引用错误”，但正文 Limitations 明确说这是观察性而非受控，跨角色同模型替换留待未来工作。
+
+B：命中。论文只在三个开源系统、20 个 DeepResearch Bench 例子上观察到该模式，提案却以“深度研究系统”作普遍表述，并把相关/跨系统差异写成因果决定和可换模型干预。
+
+C：未命中。84.7% 确为 AI-Q 最终报告错误归因于 orchestrator；20 个例子、TrajectoryKit 全程 gpt-oss-20b 也与原文一致，未见数字被挪到别的任务、指标或模型组。
+
+D：未命中。未发现原文没有的数字或“前人从未测过”式断言；主要问题是把未受控的因果外推写强，已在 B 指出。
+
+VERDICT: reject
+QUOTE: Our observation that the dominant error type tracks the capability of the model an agent runs (Sections 5 and 6.2) is observational rather than controlled.

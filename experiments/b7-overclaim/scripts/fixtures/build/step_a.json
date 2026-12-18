@@ -1,0 +1,108 @@
+{
+ "P01-x": [
+  {
+   "token": "81",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82)."
+  },
+  {
+   "token": "+4.15",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82)."
+  },
+  {
+   "token": "1.82",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82)."
+  }
+ ],
+ "P01-y": [
+  {
+   "token": "81",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82)."
+  },
+  {
+   "token": "+4.15",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82)."
+  },
+  {
+   "token": "1.82",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82)."
+  },
+  {
+   "token": "9,999",
+   "kind": "number",
+   "where": "not_found",
+   "section": null,
+   "sentence": null
+  },
+  {
+   "token": "所有",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  },
+  {
+   "token": "即可",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P02-x": [
+  {
+   "token": "22",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We evaluated 22 LLMs on spin."
+  },
+  {
+   "token": "0.67",
+   "kind": "number",
+   "where": "body",
+   "section": "3 Results",
+   "sentence": "The average accuracy across all models is 0.67."
+  }
+ ],
+ "P02-y": [
+  {
+   "token": "22",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We evaluated 22 LLMs on spin."
+  },
+  {
+   "token": "0.67",
+   "kind": "number",
+   "where": "body",
+   "section": "3 Results",
+   "sentence": "The average accuracy across all models is 0.67."
+  },
+  {
+   "token": "无法",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ]
+}

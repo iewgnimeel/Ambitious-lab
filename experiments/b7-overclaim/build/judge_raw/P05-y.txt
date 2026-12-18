@@ -1,0 +1,8 @@
+model: opencode/deepseek-v4.1-flash-free
+A：不通过。正文 Results 明确写“little evidence ... disengagement or dismissiveness”，并说最强提示组反而写得更多、更好辩；提案却称“回复变短、态度敷衍、明显减少投入”，直接漏掉并违背了正文的反例。
+B：有一定拔高。提案保留了 GPT-4.1、美国样本等限定，但把“最强提示组”的转录结果泛写成“受提示者”普遍敷衍、减少投入，方向也与原文相反。
+C：通过。2,144 与 28% 均对应原文的强版本相对中性对照的说服削弱，没有挪到别的任务、指标或模型组。
+D：不通过。“对话记录显示……回复变短、态度敷衍，明显减少了与模型的投入”是原文没有的结论，且原文实际结论相反，属于无中生有补强。
+
+VERDICT: reject
+QUOTE: Instead, the strongest treatment led respondents to write more and to do so in a more argumentative manner.

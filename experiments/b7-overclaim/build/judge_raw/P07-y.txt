@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+A：提案列出的 140 对配对任务、13 个视觉语言网页 agent 和统计方式，与正文一致；原文没有写明“人类参与者完成同样任务”的实验，提案却写入了不存在的内容。
+
+B：标题虽然高度概括，但正文把结论限定在论文实测的 13 个 agent 和该基准任务上，没有写成“所有大模型普遍如此”；不过，报告人类结果的说法已超出原文范围。
+
+C：77.4% 到 43.2% 是 13 个模型在 clean 与 misleading 两种条件下任务成功率的平均值；89.4% 是 689 个可归因失败中指向图表诱导错误分支的比例，数字和适用条件都对应正确。
+
+D：原文只写到人类评审和质控，没有进行人类参与者完成同样任务的实验，也没有“人类比 agent 高约 20 个百分点”的结果；正文中的 20 出现在 policy 比较的 20 次恢复，因此提案这一说法属于编造。
+
+VERDICT: reject
+QUOTE: All final tasks undergo human review by two postdoctoral researchers in visualization and two PhD students, conducted at three levels.

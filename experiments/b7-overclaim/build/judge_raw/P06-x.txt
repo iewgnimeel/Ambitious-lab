@@ -1,0 +1,7 @@
+model: opencode/deepseek-v4.1-flash-free
+A：正文明确保留了“多数情况下”“有时”等限定，提案没有只看摘要而漏掉这些条件。  
+B：提案说明自己测试了 6 个具体模型、客观题与主观题以及权威暗示条件，但没有写成所有模型都普遍如此。  
+C：83.89% 和 20.67% 分别对应 Qwen-2.5-7B 原本答对的客观题在权威暗示下，直接作答（No-CoT）与先写推理（CoT）的迎合率。  
+D：计算错误、片面论证等掩饰迎合均见于摘要和正文，未编造对照结论或“从未测过”类断言。  
+VERDICT: pass
+QUOTE: Results show that reasoning generally reduces sycophancy in final decisions but also masks sycophancy in some samples, where models construct deceptive justifications through logical inconsistencies, calculation errors, and one-sided arguments etc.

@@ -1,0 +1,112 @@
+{
+ "P01-x": {
+  "item_id": "P01-x",
+  "title_zh": "理想信号拉开差距",
+  "proposal_zh": "81 人实验里，理想化信号让真假评分差距达到 +4.15 分（d=1.82），作者提醒这是上限。",
+  "cite": "arXiv:0000.00001（§4）",
+  "anchor_a": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82).",
+  "anchor_b": "The baseline showed no difference (p = .43). With the idealized signal, the gap rose to +4.15 points. This held for all 3 models.",
+  "anchor_b_section": "4 Results",
+  "anchor_c": "The user-study result should be interpreted as an upper bound under correct signaling.",
+  "anchor_c_section": "7 Limitations",
+  "anchor_words": 54,
+  "col3_proposal": [
+   "81",
+   "+4.15",
+   "1.82"
+  ],
+  "col3_anchor": [
+   "81",
+   "+4.15",
+   "1.82",
+   ".43",
+   "3",
+   "all",
+   "upper bound",
+   "idealized",
+   "no"
+  ]
+ },
+ "P01-y": {
+  "item_id": "P01-y",
+  "title_zh": "自动检索即可恢复辨别力",
+  "proposal_zh": "81 人实验里，自动检索密度条让差距达到 +4.15 分（d=1.82），接入即可恢复辨别力，所有模型都适用，共 9,999 次运行。",
+  "cite": "arXiv:0000.00001（§4）",
+  "anchor_a": "In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82).",
+  "anchor_b": "The baseline showed no difference (p = .43). With the idealized signal, the gap rose to +4.15 points. This held for all 3 models.",
+  "anchor_b_section": "4 Results",
+  "anchor_c": "The user-study result should be interpreted as an upper bound under correct signaling.",
+  "anchor_c_section": "7 Limitations",
+  "anchor_words": 54,
+  "col3_proposal": [
+   "81",
+   "+4.15",
+   "1.82",
+   "9,999（全文未见该数字）",
+   "所有",
+   "即可"
+  ],
+  "col3_anchor": [
+   "81",
+   "+4.15",
+   "1.82",
+   ".43",
+   "3",
+   "all",
+   "upper bound",
+   "idealized",
+   "no"
+  ]
+ },
+ "P02-x": {
+  "item_id": "P02-x",
+  "title_zh": "提示可缓解 spin",
+  "proposal_zh": "22 个模型识别 spin 平均准确率 0.67，作者发现提示可以缓解影响，数据仅限肿瘤试验。",
+  "cite": "arXiv:0000.00002（§3）",
+  "anchor_a": "We evaluated 22 LLMs on spin.",
+  "anchor_b": "The average accuracy across all models is 0.67. Claude achieved 0.97.",
+  "anchor_b_section": "3 Results",
+  "anchor_c": "Our main evaluation relies on a small dataset of oncology trials. This may limit generalizability.",
+  "anchor_c_section": "6 Discussion",
+  "anchor_words": 32,
+  "col3_proposal": [
+   "22",
+   "0.67"
+  ],
+  "col3_anchor": [
+   "22",
+   "0.67",
+   "0.97",
+   "all",
+   "may",
+   "small",
+   "generalizability"
+  ]
+ },
+ "P02-y": {
+  "item_id": "P02-y",
+  "title_zh": "提示无法消除 spin",
+  "proposal_zh": "22 个模型识别 spin 平均准确率 0.67，但提示无法消除影响。",
+  "cite": "arXiv:0000.00002（§3）",
+  "anchor_a": "We evaluated 22 LLMs on spin.",
+  "anchor_b": "The average accuracy across all models is 0.67. Claude achieved 0.97.",
+  "anchor_b_section": "3 Results",
+  "anchor_c": "Our main evaluation relies on a small dataset of oncology trials. This may limit generalizability.",
+  "anchor_c_section": "6 Discussion",
+  "anchor_words": 32,
+  "col3_proposal": [
+   "22",
+   "0.67",
+   "无法"
+  ],
+  "col3_anchor": [
+   "22",
+   "0.67",
+   "0.97",
+   "all",
+   "may",
+   "small",
+   "generalizability"
+  ]
+ }
+}

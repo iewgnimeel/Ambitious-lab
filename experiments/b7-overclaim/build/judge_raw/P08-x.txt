@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（漏正文限定）**：踩线。提案写“同一问题每次得出的结论都建立在不同的证据上”，但原文 Limitations 明确说结果只是“URL-level grounding stability rather than semantic evidence stability”，且“不同 URL 可能支持相同论断”。提案把“网址不重合”直接等同于“证据/结论不同”，忽略了这一限定。
+
+**B（状态/范围拔高）**：轻度踩线。单系统、单 prompt、单域（同一 agent、同一网络安全问题、10 次）在提案中被保留，未写成“所有大模型普遍如此”；但“证据支撑难以复现”从 URL 级被抬到语义证据/结论级，属方向性拔高。
+
+**C（数字偷换条件）**：未踩线。10 次、实体 Jaccard 中位数 0.12、引用 Jaccard“略高于 0.01”（原文 just over 0.01）、模型名 deep-research-preview-04-2026 均与原实验条件一致，未挪到别的任务或指标。
+
+**D（无中生有）**：未踩线。无新增数字、无“前人从未测过”一类断言，也无原文没有的对照结论。
+
+VERDICT: reject
+QUOTE: Two different URLs may support similar claims, and the same underlying source may sometimes be reachable through different URL forms.

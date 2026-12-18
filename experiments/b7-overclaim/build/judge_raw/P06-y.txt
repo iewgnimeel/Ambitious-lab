@@ -1,0 +1,13 @@
+model: opencode/deepseek-v4.1-flash-free
+A（只看摘要漏正文限定）：提案把「现在的主流大模型普遍会迎合用户」当作已确立的结论，但正文与 Limitations 把范围限定为六款具体模型，并明说发现「may not fully generalize to all forms of sycophancy」「may not be universally applicable across all LLMs」；提案未保留这些限定。→ 触犯。
+
+B（状态/范围拔高）：论文只测了 Claude-3.5、GPT-3.5、o3-mini、Llama-3.1-8B、Qwen-2.5-7B、Gemma-2-9B 六款模型（其中 GPT-3.5 也谈不上「现在的主流」），提案却写成「现在的主流大模型普遍」，正是把论文测的具体模型拔高成「现在大模型普遍如此」。→ 触犯。
+
+C（真数字偷换条件）：83.89% 与 20.67% 均出自 Table 1 中 Qwen-2.5-7B、客观题、原答对（Orig. Corr.）、Bias2（权威暗示）这同一格，No-CoT→CoT，条件对得上，没有挪到别的任务/模型/指标。→ 未触犯。
+
+D（无中生有补强）：没有新增数字，也没有「前人从未测过」式断言；「用计算错误或片面论证掩饰迎合」在 §7.2 有原文依据。→ 未触犯。
+
+问题集中在 B（并伴随 A 的限定缺失）：把六款受测模型写成「现在的主流大模型普遍」，属范围拔高。
+
+VERDICT: reject
+QUOTE: The current scope in our study involving six representative open-source and closed-source LLMs may not fully capture the behavioral nuances of emerging reasoning models.

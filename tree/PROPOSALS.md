@@ -125,6 +125,22 @@ agent 不直接改节点，而是在这里提。每周简报会把"待看"的条
 
 ## 已处理
 
+### P-20261219-3 · B7-overclaim 提前收口：取消 28 题人工盲测，默认改用“脚本预查 + 异族模型全文复核”
+- 针对：`B7`（[RESEARCH.md](RESEARCH.md)）、[STATE.md](STATE.md) 与 [experiments/b7-overclaim/](../experiments/b7-overclaim/)
+- 标签：`[B7, D2, D5]` · `[Agent外壳 / Model / Human]`
+- 意图强度：`S0 · 已采纳为默认防说过头流程`
+- 改什么：
+  1. **跳过人工盲测，直接收口 B7-overclaim：** 原人工盲测存在 3 处设计/实现瑕疵（普通组 45 秒 vs 卡片组 65 秒不等时、14 篇论文每篇一真一假跨块出现存在前后串题、卡片脚本数字正则不认小数尾零与 0–20 英文数词导致 4 处假 `全文未见`）。同时核对已跑完的程序自动判（[group3.json](../experiments/b7-overclaim/results/group3.json)，免费模型 `opencode/deepseek-v4.1-flash-free`）：**说过头抓出 `14/14`（Batch A `7/7`、Batch B `7/7`）**；唯一 1 个误杀（`P01-x`）实际抓出了原论文自身矛盾（摘要称 10 个模型 `53,090` 个网址，正文表格相加为 `23,269`，见 [verification.md](../experiments/b7-overclaim/key/verification.md#L112)）。按原定平局规则，即使人拿满分也赢不过程序。
+  2. **修复数字预查脚本：** 已更新 [b7lib.py](../experiments/b7-overclaim/scripts/b7lib.py#L168-L209) 与 [make_cards.py](../experiments/b7-overclaim/scripts/make_cards.py#L116-L143)（小数允许尾零、`0–20` 匹配英文单词），重跑后 4 处假报警清零。
+  3. **确立默认 3 步防“说过头”流程（不新造软件）：**
+     - ① **脚本预查**：提案引用公开全文时，确定性脚本先查数字在全文的位置作为线索（不单独用于判死刑，因无法排除原文别处刚好出现同个小数字）；
+     - ② **异族模型全文复核**：用与写提案不同家族的模型读“提案 + 论文全文（去参考文献/附录）”，逐条检查 4 类说过头并强制输出 `pass`/`reject` + 1 句逐字英文原句；`reject` 提案不进主建议，把冲突原句附在最前；
+     - ③ **人只管两类判断**：研究方向/资源取舍，以及复核标红项或升级 `K`/`F` 时的关键原句确认。
+- 改了哪条现有规则/动作：停止推进 `experiments/b7-overclaim/build/test.html` 人工测试；将“脚本数字预查 + 异族模型全文复核 + 逐字原句”定为后续引用公开论文提案的默认把关流程（未改 `RESEARCH.md` 节点状态，仅记录收口与默认流程）。
+- 为什么 / 证据：[experiments/b7-overclaim/results/group3.json](../experiments/b7-overclaim/results/group3.json)、[experiments/b7-overclaim/build/judge_raw/P01-x.txt](../experiments/b7-overclaim/build/judge_raw/P01-x.txt)、[experiments/b7-overclaim/key/verification.md](../experiments/b7-overclaim/key/verification.md)；边界：结论仅基于 28 道受控改写题，真实线上提案仍保留逐字原句供人按需抽查。
+- 提出者：Antigravity（Gemini Helium），2026-12-19
+- 状态：接受 2026-12-19（人在对话里先选方案 A“跳过人工测试、讨论默认流程并修正则”，随后回复 `ok` 确认写入）。已落地：[b7lib.py](../experiments/b7-overclaim/scripts/b7lib.py) / [make_cards.py](../experiments/b7-overclaim/scripts/make_cards.py) 修复并重跑卡片与预查；[STATE.md](STATE.md) 同步更新。
+
 ### P-20261218-3 · 补齐研究闭环规则并把 B4 按已知（K）收口结算
 - 针对：[README.md](README.md) 生长规则、`B4`（[RESEARCH.md](RESEARCH.md)）与 [STATE.md](STATE.md)（承接并落地 `P-20261218-1` 的唤醒前闸门与 `P-20261218-2` 的单一验证优先原则）
 - 改什么：

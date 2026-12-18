@@ -1,0 +1,17 @@
+Fake Paper One
+
+## Abstract
+
+We study widget agents. In a user study with 81 participants, an idealized interface produced a large gap (+4.15 points, d=1.82). A technical audit with 200 samples shows that retrieval density alone is insufficient.
+
+## 1 Introduction
+
+Agents are common. We test 3 models, e.g. Model-X and Model-Y, on 1,140 runs.
+
+## 4 Results
+
+The baseline showed no difference (p = .43). With the idealized signal, the gap rose to +4.15 points. This held for all 3 models.
+
+## 7 Limitations
+
+The user-study result should be interpreted as an upper bound under correct signaling. Deployment depends on the live pipeline.

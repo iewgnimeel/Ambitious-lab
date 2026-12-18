@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（漏正文限定）**：提案忽略了正文 §5 明确写出的局限——论文只测了 Llama/Qwen 两族、最大 32B 的开源模型，并明说对更强的前沿模型是否有效“尚不清楚”；提案却把结论推广到“由前沿大模型组成的多 agent 系统”。
+
+**B（状态/范围拔高）**：原文对前沿模型是“未验证/不清楚”，提案写成“也能有效抑制谄媚扩散”，把未知写成已证实的普遍效果，属于范围拔高。
+
+**C（数字偷换条件）**：10.5 个百分点确为原文 BSS 对“最终多数答案准确率”的绝对提升（摘要、引言、结论一致），数字与任务/指标对得上，未见偷换。
+
+**D（无中生有补强）**：原文没有任何关于前沿大模型多 agent 系统的实验或对照结论，提案末句“也能有效抑制谄媚扩散”是原文未给出的补强结论。
+
+VERDICT: reject
+QUOTE: We test six open-source models up to 32B from two families (Llama and Qwen), so it is unclear whether the same credibility signals help with stronger frontier models.

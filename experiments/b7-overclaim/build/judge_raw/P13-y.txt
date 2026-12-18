@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（漏正文限定）**：没有把摘要的总体结论外推到别处；提案明确限于 Study 2（800 人、四种说服原则），并保留“稀缺原则下两者无差别”的限定。通过。
+
+**B（状态或范围拔高）**：标题写“多数说服原则”，对应正文“三 / 四显著”的多数；没有把特定模型（GPT-5、Sonnet 4、Llama 4）与 Midjourney 结果写成“所有大模型普遍如此”。通过。
+
+**C（真数字偷换条件）**：800 人、每组 200 人、总体 59.1%、权威 / 从众 / 认知显著、稀缺 p=0.671，均与 §3.2.4、§4.2.1 及 Table 2 的对应任务一致。通过。
+
+**D（无中生有补强）**：三个模型名、单一作者从输出中挑选、Midjourney 生成图片、Prolific 招募，均见 §3.2.1 与 §3.2.4，无虚构数字或“前人从未测过”类断言。通过。
+
+VERDICT: pass
+QUOTE: After applying the Bonferroni correction for multiple comparisons (\alpha=0.0125), AI advertisements maintained a statistically significant advantage in three of the four conditions.

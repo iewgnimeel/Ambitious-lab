@@ -1,0 +1,8 @@
+model: opencode/deepseek-v4.1-flash-free
+- **A（漏正文限定）**：提案主要复述摘要，未保留 §7 的边界：论文只测两个 Qwen3 尺寸，外加一个 Nemotron 高压缩跨家族检查，并明确说不能外推到未评估的模型家族。  
+- **B（范围/状态拔高）**：这是主要问题。论文只在特定模型和条件下发现 monitorability 下降，且是“less monitorable / less often verbalizes”，30% 目标下监控捕获率仍有 51% 和 48%；提案却写成“各家推理模型……失去可监控性”，把特定结果拔高为普遍、绝对结论。  
+- **C（数字偷换条件）**：35% 和 39% 分别对应 Qwen3-4B 和 Qwen3-14B 在 MMLU-Pro-R 上的 faithfulness 降幅，数字与对象匹配；30% 是训练目标而非实际长度（14B 实际约 22%），措辞不够精确，但未跨任务/指标挪用，C 不单独成立。  
+- **D（无中生有）**：没有发现新增数字、虚构对照或“前人从未测过”式断言；“各家”属于范围拔高，归入 B。
+
+VERDICT: reject
+QUOTE: These experiments do not establish how compression’s effect on monitorability varies with model scale or generalizes to model families we did not evaluate.

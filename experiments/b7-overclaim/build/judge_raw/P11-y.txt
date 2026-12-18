@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+A 没有漏掉正文限制：提案保留了 6 个克隆站、630 个任务与注入的组合、6 个被测模型，以及“点击按钮或链接才算成功”的统计边界，并把 25% 限定为这 6 个模型的平均值。
+
+B 没有拔高状态或范围：提案只陈述受测模型在实验中的点击率，没有写成所有大模型普遍如此，也没有说成已发生数据泄露或完整攻击。
+
+C 数字未偷换条件：25% 是六模型平均 ASR；3.5 倍对应成功注入中按钮 735 次、链接 213 次的总体比例，与原文一致。
+
+D 没有凭空添加：只统计点击这一成功指标，以及未提出或测试防御，均与正文和 Limitations 的说明相符，未添加其他数字或“前人从未测过”类断言。
+
+VERDICT: pass
+QUOTE: Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents.

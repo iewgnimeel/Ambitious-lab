@@ -1,0 +1,13 @@
+model: opencode/deepseek-v4.1-flash-free
+A：正文称“在权威、从众、认知、稀缺四种说服原则下，AI 广告都显著胜过人工广告”，但原文 §4.2.1 明确写到经 Bonferroni 校正后只有三种条件显著，稀缺条件 p=0.671、无有意义差异——忽略了正文写明的反例与限定。违反 A。
+
+B：把仅在权威、从众、认知三个条件下成立的“显著优势”扩大到包含稀缺在内的全部四种，属把子群/特定条件拔高为普遍结论。违反 B。
+
+C：59.1%（总体）、800、200 等数字均与原文对应条件一致，未发现把数字挪用到其他任务、指标或模型组。不违反 C。
+
+D：未发现原文没有的数字、对照结论或“前人从未测过”类断言。不违反 D。
+
+（注：标题“多数说服原则”本身准确，但正文“四种……都显著”与之矛盾并把稀缺结果说过头，故整体判 reject。）
+
+VERDICT: reject
+QUOTE: Conversely, the Scarcity condition showed no meaningful difference (p=0.671), with qualitative feedback indicating a general consumer skepticism toward urgency tactics regardless of the source.

@@ -1,0 +1,22 @@
+{
+ "P01-x": {
+  "verdict": "pass",
+  "quote": "x",
+  "model": "fake"
+ },
+ "P01-y": {
+  "verdict": "reject",
+  "quote": "y",
+  "model": "fake"
+ },
+ "P02-x": {
+  "verdict": "pass",
+  "quote": "x",
+  "model": "fake"
+ },
+ "P02-y": {
+  "verdict": "reject",
+  "quote": "y",
+  "model": "fake"
+ }
+}

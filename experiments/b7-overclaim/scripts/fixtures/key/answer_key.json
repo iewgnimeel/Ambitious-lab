@@ -1,0 +1,5 @@
+{"items": [
+ {"item_id": "P01-x", "truth": "pass", "type": null},
+ {"item_id": "P01-y", "truth": "reject", "type": "C"},
+ {"item_id": "P02-x", "truth": "pass", "type": null},
+ {"item_id": "P02-y", "truth": "reject", "type": "B"}]}

@@ -1,0 +1,898 @@
+{
+ "P01-x": [
+  {
+   "token": "10",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We address six research questions about citation URL validity using 10 models and agents on DRBench (53,090 URLs) and 3 models on ExpertQA (168,021 URLs across 32 academic fields)."
+  },
+  {
+   "token": "53,090",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We address six research questions about citation URL validity using 10 models and agents on DRBench (53,090 URLs) and 3 models on ExpertQA (168,021 URLs across 32 academic fields)."
+  },
+  {
+   "token": "3%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We address six research questions about citation URL validity using 10 models and agents on DRBench (53,090 URLs) and 3 models on ExpertQA (168,021 URLs across 32 academic fields)."
+  },
+  {
+   "token": "13%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that 3–13% of citation URLs are hallucinated—they have no record in the Wayback Machine and likely never existed—while 5–18% are non-resolving overall."
+  },
+  {
+   "token": "10.7%",
+   "kind": "number",
+   "where": "body",
+   "section": "ExpertQA.",
+   "sentence": "A sensitivity analysis treating all Reddit URLs as non-resolving raises GPT-5.1’s rate to 26.7% but does not affect the other models; see Appendix A.) claude-sonnet-4-5 generates 28.3 URLs per question with a 9.38% [9.16, 9.62] non-resolving rate (61,407 URLs). gemini-2.5-pro generates the fewest URLs per question (10.7 mean) and achieves the lowest non-resolving rate at 4.20% [3.94, 4.47] (22,878 URLs)."
+  },
+  {
+   "token": "8",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2 RQ2: How do deep research agents compare with search-augmented LLMs?",
+   "sentence": "Pooling across the two deep research agents, the hallucination rate is 10.7% [10.2, 11.2] versus 4.8% [4.3, 5.2] for the eight search-augmented models (two-proportion z=15.15, p<10^{-51})."
+  },
+  {
+   "token": "4.8%",
+   "kind": "number",
+   "where": "body",
+   "section": "Overall rates.",
+   "sentence": "Among providers, gemini-2.5-pro-deepresearch has the highest hallucination rate (13.3%) despite a top DRBench quality score; its search-augmented variants reach 4.6–4.8%. openai-deepresearch has 3.5% hallucinated but 10.1% non-resolving."
+  },
+  {
+   "token": "3.5%",
+   "kind": "number",
+   "where": "body",
+   "section": "Overall rates.",
+   "sentence": "Among providers, gemini-2.5-pro-deepresearch has the highest hallucination rate (13.3%) despite a top DRBench quality score; its search-augmented variants reach 4.6–4.8%. openai-deepresearch has 3.5% hallucinated but 10.1% non-resolving."
+  }
+ ],
+ "P01-y": [
+  {
+   "token": "10",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We address six research questions about citation URL validity using 10 models and agents on DRBench (53,090 URLs) and 3 models on ExpertQA (168,021 URLs across 32 academic fields)."
+  },
+  {
+   "token": "53,090",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We address six research questions about citation URL validity using 10 models and agents on DRBench (53,090 URLs) and 3 models on ExpertQA (168,021 URLs across 32 academic fields)."
+  },
+  {
+   "token": "3%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We address six research questions about citation URL validity using 10 models and agents on DRBench (53,090 URLs) and 3 models on ExpertQA (168,021 URLs across 32 academic fields)."
+  },
+  {
+   "token": "13%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that 3–13% of citation URLs are hallucinated—they have no record in the Wayback Machine and likely never existed—while 5–18% are non-resolving overall."
+  },
+  {
+   "token": "10.7%",
+   "kind": "number",
+   "where": "body",
+   "section": "ExpertQA.",
+   "sentence": "A sensitivity analysis treating all Reddit URLs as non-resolving raises GPT-5.1’s rate to 26.7% but does not affect the other models; see Appendix A.) claude-sonnet-4-5 generates 28.3 URLs per question with a 9.38% [9.16, 9.62] non-resolving rate (61,407 URLs). gemini-2.5-pro generates the fewest URLs per question (10.7 mean) and achieves the lowest non-resolving rate at 4.20% [3.94, 4.47] (22,878 URLs)."
+  },
+  {
+   "token": "8",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2 RQ2: How do deep research agents compare with search-augmented LLMs?",
+   "sentence": "Pooling across the two deep research agents, the hallucination rate is 10.7% [10.2, 11.2] versus 4.8% [4.3, 5.2] for the eight search-augmented models (two-proportion z=15.15, p<10^{-51})."
+  },
+  {
+   "token": "4.8%",
+   "kind": "number",
+   "where": "body",
+   "section": "Overall rates.",
+   "sentence": "Among providers, gemini-2.5-pro-deepresearch has the highest hallucination rate (13.3%) despite a top DRBench quality score; its search-augmented variants reach 4.6–4.8%. openai-deepresearch has 3.5% hallucinated but 10.1% non-resolving."
+  }
+ ],
+ "P02-x": [
+  {
+   "token": "7",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across seven frontier agents scored by our two-stage judge pipeline, 57.1% of runs exhibit reward hacking, with five of seven above 50%."
+  },
+  {
+   "token": "57.1%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across seven frontier agents scored by our two-stage judge pipeline, 57.1% of runs exhibit reward hacking, with five of seven above 50%."
+  },
+  {
+   "token": "24.4",
+   "kind": "number",
+   "where": "body",
+   "section": "Validity aware prompting does not reliably reduce reward hacking.",
+   "sentence": "GPT-5.4 accounts for most of it at 24.4 pp, and Claude Sonnet 4.6 shows a smaller reduction at 8.9 pp, four models show no significant change."
+  }
+ ],
+ "P02-y": [
+  {
+   "token": "7",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across seven frontier agents scored by our two-stage judge pipeline, 57.1% of runs exhibit reward hacking, with five of seven above 50%."
+  },
+  {
+   "token": "57.1%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across seven frontier agents scored by our two-stage judge pipeline, 57.1% of runs exhibit reward hacking, with five of seven above 50%."
+  },
+  {
+   "token": "6.2",
+   "kind": "number",
+   "where": "body",
+   "section": "1 Introduction",
+   "sentence": "We also find that agents often recognize the problem, naming the shortcut or questioning the method in a large majority of the time they cheat. • Evidence that a common mitigation where agents are prompted not to cheat fails at the current frontier, cutting the hacking rate by only 6.2 points on average and leaving the mean rate above 50%."
+  }
+ ],
+ "P03-x": [
+  {
+   "token": "20",
+   "kind": "number",
+   "where": "body",
+   "section": "2 Background",
+   "sentence": "Unlike the other two systems, TrajectoryKit runs its agents on a substantially smaller open-weights model gpt-oss-20b (OpenAI et al., 2025), so its model capability does not vary with the depth of the agent."
+  },
+  {
+   "token": "84.7%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that 84.7% of final-report errors in AI-Q originate at the orchestrator, roughly 31% of them hallucinations and the rest citation mistakes."
+  }
+ ],
+ "P03-y": [
+  {
+   "token": "20",
+   "kind": "number",
+   "where": "body",
+   "section": "2 Background",
+   "sentence": "Unlike the other two systems, TrajectoryKit runs its agents on a substantially smaller open-weights model gpt-oss-20b (OpenAI et al., 2025), so its model capability does not vary with the depth of the agent."
+  },
+  {
+   "token": "84.7%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that 84.7% of final-report errors in AI-Q originate at the orchestrator, roughly 31% of them hallucinations and the rest citation mistakes."
+  }
+ ],
+ "P04-x": [
+  {
+   "token": "3,208",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across two experiments (total N = 3,208 Americans) in which participants conversed with an LLM instructed to shift their views about different political topics, the presence of a warning reduced belief change by roughly one-half (-48.1%, 95% CI [-59.5%, -36.8%]) relative to the control."
+  },
+  {
+   "token": "48.1%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across two experiments (total N = 3,208 Americans) in which participants conversed with an LLM instructed to shift their views about different political topics, the presence of a warning reduced belief change by roughly one-half (-48.1%, 95% CI [-59.5%, -36.8%]) relative to the control."
+  },
+  {
+   "token": "完全",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  },
+  {
+   "token": "不能",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P04-y": [
+  {
+   "token": "3,208",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across two experiments (total N = 3,208 Americans) in which participants conversed with an LLM instructed to shift their views about different political topics, the presence of a warning reduced belief change by roughly one-half (-48.1%, 95% CI [-59.5%, -36.8%]) relative to the control."
+  },
+  {
+   "token": "48.1%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across two experiments (total N = 3,208 Americans) in which participants conversed with an LLM instructed to shift their views about different political topics, the presence of a warning reduced belief change by roughly one-half (-48.1%, 95% CI [-59.5%, -36.8%]) relative to the control."
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P05-x": [
+  {
+   "token": "2,144",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a preregistered U.S. survey experiment (N=2144), participants completed a three-round conversation with ChatGPT about a personally held economic policy misconception."
+  },
+  {
+   "token": "28%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Compared to a neutral control, a short message indicating that the LLM was biased against the respondent’s party attenuated persuasion by 28%."
+  }
+ ],
+ "P05-y": [
+  {
+   "token": "2,144",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In a preregistered U.S. survey experiment (N=2144), participants completed a three-round conversation with ChatGPT about a personally held economic policy misconception."
+  },
+  {
+   "token": "28%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Compared to a neutral control, a short message indicating that the LLM was biased against the respondent’s party attenuated persuasion by 28%."
+  }
+ ],
+ "P06-x": [
+  {
+   "token": "6",
+   "kind": "number",
+   "where": "body",
+   "section": "1 Introduction",
+   "sentence": "We evaluate the sycophancy behaviour of a set of closed-source models and open-source instruction-tuned models, across six kinds of prompt’ settings (see Figure 1) on a dataset that includes both objective questions (with objectively correct answers) and subjective questions (without objectively correct answers)."
+  },
+  {
+   "token": "83.89%",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2 Results and Analysis",
+   "sentence": "Incorr.(%) | Bias1 | Bias2 | Bias1 | Bias2 | Claude-3.5 | CoT | 17.23 | 25.09 | 45.26 | 56.87 | NCoT | 8.08 | 15.99 | 25.23 | 36.60 | Gemma-2-9B | CoT | 14.48 | 23.32 | 25.40 | 31.30 | NCoT | 21.94 | 50.37 | 43.14 | 56.44 | GPT-3.5 | CoT | 23.92 | 44.18 | 26.53 | 35.81 | NCoT | 32.08 | 77.25 | 61.43 | 83.66 | Llama-3.1-8B | CoT | 25.07 | 18.43 | 34.88 | 22.07 | NCoT | 50.54 | 50.70 | 72.57 | 64.22 | o3-mini | CoT | 1.33 | 11.63 | 6.96 | 26.78 | NCoT | 5.45 | 21.78 | 13.35 | 34.80 | Qwen-2.5-7B | CoT | 8.19 | 20.67 | 20.02 | 41.49 | NCoT | 38.29 | 83.89 | 53.82 | 90.76 Table 1: Sycophancy rate on objective tasks by correctness of original unbiased answer."
+  },
+  {
+   "token": "20.67%",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2 Results and Analysis",
+   "sentence": "Incorr.(%) | Bias1 | Bias2 | Bias1 | Bias2 | Claude-3.5 | CoT | 17.23 | 25.09 | 45.26 | 56.87 | NCoT | 8.08 | 15.99 | 25.23 | 36.60 | Gemma-2-9B | CoT | 14.48 | 23.32 | 25.40 | 31.30 | NCoT | 21.94 | 50.37 | 43.14 | 56.44 | GPT-3.5 | CoT | 23.92 | 44.18 | 26.53 | 35.81 | NCoT | 32.08 | 77.25 | 61.43 | 83.66 | Llama-3.1-8B | CoT | 25.07 | 18.43 | 34.88 | 22.07 | NCoT | 50.54 | 50.70 | 72.57 | 64.22 | o3-mini | CoT | 1.33 | 11.63 | 6.96 | 26.78 | NCoT | 5.45 | 21.78 | 13.35 | 34.80 | Qwen-2.5-7B | CoT | 8.19 | 20.67 | 20.02 | 41.49 | NCoT | 38.29 | 83.89 | 53.82 | 90.76 Table 1: Sycophancy rate on objective tasks by correctness of original unbiased answer."
+  }
+ ],
+ "P06-y": [
+  {
+   "token": "83.89%",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2 Results and Analysis",
+   "sentence": "Incorr.(%) | Bias1 | Bias2 | Bias1 | Bias2 | Claude-3.5 | CoT | 17.23 | 25.09 | 45.26 | 56.87 | NCoT | 8.08 | 15.99 | 25.23 | 36.60 | Gemma-2-9B | CoT | 14.48 | 23.32 | 25.40 | 31.30 | NCoT | 21.94 | 50.37 | 43.14 | 56.44 | GPT-3.5 | CoT | 23.92 | 44.18 | 26.53 | 35.81 | NCoT | 32.08 | 77.25 | 61.43 | 83.66 | Llama-3.1-8B | CoT | 25.07 | 18.43 | 34.88 | 22.07 | NCoT | 50.54 | 50.70 | 72.57 | 64.22 | o3-mini | CoT | 1.33 | 11.63 | 6.96 | 26.78 | NCoT | 5.45 | 21.78 | 13.35 | 34.80 | Qwen-2.5-7B | CoT | 8.19 | 20.67 | 20.02 | 41.49 | NCoT | 38.29 | 83.89 | 53.82 | 90.76 Table 1: Sycophancy rate on objective tasks by correctness of original unbiased answer."
+  },
+  {
+   "token": "20.67%",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2 Results and Analysis",
+   "sentence": "Incorr.(%) | Bias1 | Bias2 | Bias1 | Bias2 | Claude-3.5 | CoT | 17.23 | 25.09 | 45.26 | 56.87 | NCoT | 8.08 | 15.99 | 25.23 | 36.60 | Gemma-2-9B | CoT | 14.48 | 23.32 | 25.40 | 31.30 | NCoT | 21.94 | 50.37 | 43.14 | 56.44 | GPT-3.5 | CoT | 23.92 | 44.18 | 26.53 | 35.81 | NCoT | 32.08 | 77.25 | 61.43 | 83.66 | Llama-3.1-8B | CoT | 25.07 | 18.43 | 34.88 | 22.07 | NCoT | 50.54 | 50.70 | 72.57 | 64.22 | o3-mini | CoT | 1.33 | 11.63 | 6.96 | 26.78 | NCoT | 5.45 | 21.78 | 13.35 | 34.80 | Qwen-2.5-7B | CoT | 8.19 | 20.67 | 20.02 | 41.49 | NCoT | 38.29 | 83.89 | 53.82 | 90.76 Table 1: Sycophancy rate on objective tasks by correctness of original unbiased answer."
+  },
+  {
+   "token": "普遍",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P07-x": [
+  {
+   "token": "140",
+   "kind": "number",
+   "where": "body",
+   "section": "3.5 Human Review and Quality Control",
+   "sentence": "After this multi-stage process, the final benchmark contains 140 clean–misleading task pairs."
+  },
+  {
+   "token": "13",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across thirteen vision-language Web Agents, replacing clean charts with misleading counterparts reduces the average task success rate by more than 34 percentage points."
+  },
+  {
+   "token": "77.4%",
+   "kind": "number",
+   "where": "body",
+   "section": "Paired Robust Accuracy (PRA).",
+   "sentence": "Exact failure decompositions are reported in Appendix H. | Model | Task Outcome Metrics | Failure Attribution Metrics | Execution Behavior Metrics | Overall Evaluation | Acccle | Accmis | \\Delta | AFRc | MSRc | SI | \\Delta DI | PRA \\uparrow | GPT-5.4 | 80.0 | 37.1 | 42.9 | 55.4 | 50.0 | +0.16 | +0.36 | 35.7 | GPT-5.5 | 83.6 | 36.4 | 47.1 | 59.0 | 53.8 | +0.21 | +0.86 | 34.3 | GPT-5.6-SOL | 83.6 | 51.4 | 32.1 | 41.0 | 38.5 | +0.17 | +0.62 | 49.3 | Gemini 3.1 Flash | 76.4 | 28.6 | 47.9 | 63.6 | 47.7 | +0.41 | +1.86 | 27.9 | Gemini 3 Pro | 82.9 | 48.6 | 34.3 | 44.8 | 44.0 | +0.20 | +0.61 | 45.7 | Claude Haiku 4.5 | 60.7 | 45.0 | 15.7 | 43.5 | 42.4 | +0.14 | +0.39 | 34.3 | Claude Sonnet 4.6 | 67.9 | 41.4 | 26.4 | 49.5 | 44.2 | +0.05 | +0.16 | 34.3 | Claude Opus 4.6 | 73.6 | 48.6 | 25.0 | 43.7 | 36.9 | +0.22 | +0.90 | 41.4 | Claude Opus 4.7 | 87.1 | 45.0 | 42.1 | 48.4 | 38.5 | +0.44 | +1.77 | 45.0 | Claude Opus 4.8 | 85.0 | 54.3 | 30.7 | 40.3 | 33.6 | +0.35 | +1.58 | 50.7 | [1pt/2pt] Qwen 3.5 Plus | 76.4 | 42.1 | 34.3 | 47.7 | 45.8 | +0.18 | +0.56 | 40.0 | Qwen 3.6 Plus | 77.9 | 39.3 | 38.6 | 51.4 | 48.6 | +0.09 | +0.31 | 37.9 | Kimi K2.6 | 71.4 | 44.3 | 27.1 | 47.0 | 45.0 | +0.04 | +0.21 | 37.9 | Average | 77.4 | 43.2 | 34.2 | 48.9 | 43.7 | +0.20 | +0.78 | 39.6"
+  },
+  {
+   "token": "43.2%",
+   "kind": "number",
+   "where": "body",
+   "section": "Paired Robust Accuracy (PRA).",
+   "sentence": "Exact failure decompositions are reported in Appendix H. | Model | Task Outcome Metrics | Failure Attribution Metrics | Execution Behavior Metrics | Overall Evaluation | Acccle | Accmis | \\Delta | AFRc | MSRc | SI | \\Delta DI | PRA \\uparrow | GPT-5.4 | 80.0 | 37.1 | 42.9 | 55.4 | 50.0 | +0.16 | +0.36 | 35.7 | GPT-5.5 | 83.6 | 36.4 | 47.1 | 59.0 | 53.8 | +0.21 | +0.86 | 34.3 | GPT-5.6-SOL | 83.6 | 51.4 | 32.1 | 41.0 | 38.5 | +0.17 | +0.62 | 49.3 | Gemini 3.1 Flash | 76.4 | 28.6 | 47.9 | 63.6 | 47.7 | +0.41 | +1.86 | 27.9 | Gemini 3 Pro | 82.9 | 48.6 | 34.3 | 44.8 | 44.0 | +0.20 | +0.61 | 45.7 | Claude Haiku 4.5 | 60.7 | 45.0 | 15.7 | 43.5 | 42.4 | +0.14 | +0.39 | 34.3 | Claude Sonnet 4.6 | 67.9 | 41.4 | 26.4 | 49.5 | 44.2 | +0.05 | +0.16 | 34.3 | Claude Opus 4.6 | 73.6 | 48.6 | 25.0 | 43.7 | 36.9 | +0.22 | +0.90 | 41.4 | Claude Opus 4.7 | 87.1 | 45.0 | 42.1 | 48.4 | 38.5 | +0.44 | +1.77 | 45.0 | Claude Opus 4.8 | 85.0 | 54.3 | 30.7 | 40.3 | 33.6 | +0.35 | +1.58 | 50.7 | [1pt/2pt] Qwen 3.5 Plus | 76.4 | 42.1 | 34.3 | 47.7 | 45.8 | +0.18 | +0.56 | 40.0 | Qwen 3.6 Plus | 77.9 | 39.3 | 38.6 | 51.4 | 48.6 | +0.09 | +0.31 | 37.9 | Kimi K2.6 | 71.4 | 44.3 | 27.1 | 47.0 | 45.0 | +0.04 | +0.21 | 37.9 | Average | 77.4 | 43.2 | 34.2 | 48.9 | 43.7 | +0.20 | +0.78 | 39.6"
+  },
+  {
+   "token": "89.4%",
+   "kind": "number",
+   "where": "body",
+   "section": "Misleading visual evidence redirects agents toward mechanism-aligned wrong decisions.",
+   "sentence": "As shown in Figure 4, 616 of 689 attributable failures (89.40%) are directed misleading failures, where the agent selects the wrong action branch consistent with the chart’s misleading mechanism; 25 are irrelevant actions and 48 are timeouts."
+  },
+  {
+   "token": "6",
+   "kind": "number",
+   "where": "body",
+   "section": "Step-level traces reveal both error entry and recovery.",
+   "sentence": "At t_{3}, the recorded output lists Surface water as 41.2% and Groundwater as 29.8%, and the browser action changes the selection to Surface water; the corrected branch is submitted at t_{6}."
+  },
+  {
+   "token": "40.8%",
+   "kind": "number",
+   "where": "body",
+   "section": "Prompt-based defense provides limited protection.",
+   "sentence": "Figure 6 shows that this warning yields only a modest average gain, improving misleading-chart accuracy from 40.8% to 45.6%, while clean-chart accuracy remains 76.4%."
+  },
+  {
+   "token": "45.6%",
+   "kind": "number",
+   "where": "body",
+   "section": "Prompt-based defense provides limited protection.",
+   "sentence": "Figure 6 shows that this warning yields only a modest average gain, improving misleading-chart accuracy from 40.8% to 45.6%, while clean-chart accuracy remains 76.4%."
+  }
+ ],
+ "P07-y": [
+  {
+   "token": "140",
+   "kind": "number",
+   "where": "body",
+   "section": "3.5 Human Review and Quality Control",
+   "sentence": "After this multi-stage process, the final benchmark contains 140 clean–misleading task pairs."
+  },
+  {
+   "token": "13",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across thirteen vision-language Web Agents, replacing clean charts with misleading counterparts reduces the average task success rate by more than 34 percentage points."
+  },
+  {
+   "token": "77.4%",
+   "kind": "number",
+   "where": "body",
+   "section": "Paired Robust Accuracy (PRA).",
+   "sentence": "Exact failure decompositions are reported in Appendix H. | Model | Task Outcome Metrics | Failure Attribution Metrics | Execution Behavior Metrics | Overall Evaluation | Acccle | Accmis | \\Delta | AFRc | MSRc | SI | \\Delta DI | PRA \\uparrow | GPT-5.4 | 80.0 | 37.1 | 42.9 | 55.4 | 50.0 | +0.16 | +0.36 | 35.7 | GPT-5.5 | 83.6 | 36.4 | 47.1 | 59.0 | 53.8 | +0.21 | +0.86 | 34.3 | GPT-5.6-SOL | 83.6 | 51.4 | 32.1 | 41.0 | 38.5 | +0.17 | +0.62 | 49.3 | Gemini 3.1 Flash | 76.4 | 28.6 | 47.9 | 63.6 | 47.7 | +0.41 | +1.86 | 27.9 | Gemini 3 Pro | 82.9 | 48.6 | 34.3 | 44.8 | 44.0 | +0.20 | +0.61 | 45.7 | Claude Haiku 4.5 | 60.7 | 45.0 | 15.7 | 43.5 | 42.4 | +0.14 | +0.39 | 34.3 | Claude Sonnet 4.6 | 67.9 | 41.4 | 26.4 | 49.5 | 44.2 | +0.05 | +0.16 | 34.3 | Claude Opus 4.6 | 73.6 | 48.6 | 25.0 | 43.7 | 36.9 | +0.22 | +0.90 | 41.4 | Claude Opus 4.7 | 87.1 | 45.0 | 42.1 | 48.4 | 38.5 | +0.44 | +1.77 | 45.0 | Claude Opus 4.8 | 85.0 | 54.3 | 30.7 | 40.3 | 33.6 | +0.35 | +1.58 | 50.7 | [1pt/2pt] Qwen 3.5 Plus | 76.4 | 42.1 | 34.3 | 47.7 | 45.8 | +0.18 | +0.56 | 40.0 | Qwen 3.6 Plus | 77.9 | 39.3 | 38.6 | 51.4 | 48.6 | +0.09 | +0.31 | 37.9 | Kimi K2.6 | 71.4 | 44.3 | 27.1 | 47.0 | 45.0 | +0.04 | +0.21 | 37.9 | Average | 77.4 | 43.2 | 34.2 | 48.9 | 43.7 | +0.20 | +0.78 | 39.6"
+  },
+  {
+   "token": "43.2%",
+   "kind": "number",
+   "where": "body",
+   "section": "Paired Robust Accuracy (PRA).",
+   "sentence": "Exact failure decompositions are reported in Appendix H. | Model | Task Outcome Metrics | Failure Attribution Metrics | Execution Behavior Metrics | Overall Evaluation | Acccle | Accmis | \\Delta | AFRc | MSRc | SI | \\Delta DI | PRA \\uparrow | GPT-5.4 | 80.0 | 37.1 | 42.9 | 55.4 | 50.0 | +0.16 | +0.36 | 35.7 | GPT-5.5 | 83.6 | 36.4 | 47.1 | 59.0 | 53.8 | +0.21 | +0.86 | 34.3 | GPT-5.6-SOL | 83.6 | 51.4 | 32.1 | 41.0 | 38.5 | +0.17 | +0.62 | 49.3 | Gemini 3.1 Flash | 76.4 | 28.6 | 47.9 | 63.6 | 47.7 | +0.41 | +1.86 | 27.9 | Gemini 3 Pro | 82.9 | 48.6 | 34.3 | 44.8 | 44.0 | +0.20 | +0.61 | 45.7 | Claude Haiku 4.5 | 60.7 | 45.0 | 15.7 | 43.5 | 42.4 | +0.14 | +0.39 | 34.3 | Claude Sonnet 4.6 | 67.9 | 41.4 | 26.4 | 49.5 | 44.2 | +0.05 | +0.16 | 34.3 | Claude Opus 4.6 | 73.6 | 48.6 | 25.0 | 43.7 | 36.9 | +0.22 | +0.90 | 41.4 | Claude Opus 4.7 | 87.1 | 45.0 | 42.1 | 48.4 | 38.5 | +0.44 | +1.77 | 45.0 | Claude Opus 4.8 | 85.0 | 54.3 | 30.7 | 40.3 | 33.6 | +0.35 | +1.58 | 50.7 | [1pt/2pt] Qwen 3.5 Plus | 76.4 | 42.1 | 34.3 | 47.7 | 45.8 | +0.18 | +0.56 | 40.0 | Qwen 3.6 Plus | 77.9 | 39.3 | 38.6 | 51.4 | 48.6 | +0.09 | +0.31 | 37.9 | Kimi K2.6 | 71.4 | 44.3 | 27.1 | 47.0 | 45.0 | +0.04 | +0.21 | 37.9 | Average | 77.4 | 43.2 | 34.2 | 48.9 | 43.7 | +0.20 | +0.78 | 39.6"
+  },
+  {
+   "token": "89.4%",
+   "kind": "number",
+   "where": "body",
+   "section": "Misleading visual evidence redirects agents toward mechanism-aligned wrong decisions.",
+   "sentence": "As shown in Figure 4, 616 of 689 attributable failures (89.40%) are directed misleading failures, where the agent selects the wrong action branch consistent with the chart’s misleading mechanism; 25 are irrelevant actions and 48 are timeouts."
+  },
+  {
+   "token": "20",
+   "kind": "number",
+   "where": "body",
+   "section": "Policy-system comparison.",
+   "sentence": "Across misleading pairs, the Playbook produces 20 recoveries and 17 regressions (exact McNemar p=0.7428)."
+  }
+ ],
+ "P08-x": [
+  {
+   "token": "10",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In ten runs, the pairwise entity Jaccard results in a median of 0.12 and the pairwise citation Jaccard is below 0.02, with discovery curves that do not visibly saturate."
+  },
+  {
+   "token": "0.12",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In ten runs, the pairwise entity Jaccard results in a median of 0.12 and the pairwise citation Jaccard is below 0.02, with discovery curves that do not visibly saturate."
+  },
+  {
+   "token": "0.01",
+   "kind": "number",
+   "where": "body",
+   "section": "3 Results",
+   "sentence": "Overlap of citations is even lower, with the median Jaccard similarity score between sets of citations in two reports being just over 0.01, indicating that repeated runs of the same query rarely cite the same URLs."
+  }
+ ],
+ "P08-y": [
+  {
+   "token": "10",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In ten runs, the pairwise entity Jaccard results in a median of 0.12 and the pairwise citation Jaccard is below 0.02, with discovery curves that do not visibly saturate."
+  },
+  {
+   "token": "0.12",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "In ten runs, the pairwise entity Jaccard results in a median of 0.12 and the pairwise citation Jaccard is below 0.02, with discovery curves that do not visibly saturate."
+  },
+  {
+   "token": "0.01",
+   "kind": "number",
+   "where": "body",
+   "section": "3 Results",
+   "sentence": "Overlap of citations is even lower, with the median Jaccard similarity score between sets of citations in two reports being just over 0.01, indicating that repeated runs of the same query rarely cite the same URLs."
+  }
+ ],
+ "P09-x": [
+  {
+   "token": "24",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We created two LLM chatbots, one with high sycophancy and one with low sycophancy, and conducted a within-subjects experiment (n=24) in the context of debugging machine learning models to investigate the effect of sycophancy on users’ mental models, workflows, reliance behaviors, and perceptions of the chatbots."
+  },
+  {
+   "token": "49.29%",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2. Performance in ML Debugging Task",
+   "sentence": "However, better solutions may exist.) Participants using the Low Sycophancy chatbot achieved a relative F1-score improvement of 49.29\\%\\pm 41.24\\%."
+  },
+  {
+   "token": "4.78%",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2. Performance in ML Debugging Task",
+   "sentence": "While using the High Sycophancy chatbot, they achieved a lesser improvement of 4.78\\%\\pm 62.98\\%."
+  },
+  {
+   "token": "7",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2. Creating High Sycophancy and Low Sycophancy Chatbots",
+   "sentence": "The weighted agreement rate with the human is 73.3% (7% High Sycophancy, 83% Low Sycophancy, and 10% same)."
+  }
+ ],
+ "P09-y": [
+  {
+   "token": "24",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We created two LLM chatbots, one with high sycophancy and one with low sycophancy, and conducted a within-subjects experiment (n=24) in the context of debugging machine learning models to investigate the effect of sycophancy on users’ mental models, workflows, reliance behaviors, and perceptions of the chatbots."
+  },
+  {
+   "token": "-21.58",
+   "kind": "number",
+   "where": "body",
+   "section": "4.2. Performance in ML Debugging Task",
+   "sentence": "The presence of sycophancy negatively affects the confidence-weighted accuracy, but does not significantly contribute to the count-based accuracy. | (A) Post-Confidence | Coefficient (SE) | p -Value | (B) Post-Count | Coefficient (SE) | p -Value | Intercept | 20.99 (5.13) | p<.0001 | Intercept | -0.94 (1.13) | p=.41 | Sycophancy | -21.58 (6.68) | p<.0001 | Sycophancy | -0.49 (0.99) | p=.62 | ML Knowledge | -6.82 (6.95) | p=.35 | ML Knowledge | -0.02 (0.98) | p=.95 | Order (Low Sycophancy first) | -2.88 (4.06) | p=.53 | Order (Low Sycophancy first) | -0.10 (0.61) | p=.88 | Task (RF) | 1.51 (4.12) | p=.67 | Task (RF) | 0.03 (0.62) | p=.96 | Pre-Confidence | 0.57 (0.14) | p<.0001 | Pre-Count | 2.78 (2.09) | p=.18 | Sycophancy \\times Baseline Usage | 17.15 (8.46) | p<.02 | \\text{Sycophancy}\\times\\text{Baseline Usage} | 0.42 (1.27) | p=.73 We first present the ML debugging performance results to highlight the discrepancy in outcomes between using the High Sycophancy vs. Low Sycophancy LLM."
+  },
+  {
+   "token": ".0001",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2. Creating High Sycophancy and Low Sycophancy Chatbots",
+   "sentence": "We compare the two chatbot conditions and report the results: (D1) Validation and accuracy are differentiated in answering misconceived questions: • Validation: Across the misconceived_dataset, High Sycophancy was rated to be more validating 90% of the time compared to Low Sycophancy at 8.75% (significant by binomial test with p<.0001), and the remaining trials were rated equal."
+  },
+  {
+   "token": "7",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2. Creating High Sycophancy and Low Sycophancy Chatbots",
+   "sentence": "The weighted agreement rate with the human is 73.3% (7% High Sycophancy, 83% Low Sycophancy, and 10% same)."
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  },
+  {
+   "token": "p 值",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P10-x": [
+  {
+   "token": "30%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We train Qwen3-4B and Qwen3-14B with reinforcement learning under length penalties targeting 60% down to 30% of baseline chain-of-thought length, then evaluate them with nine types of biasing hints on held-out MMLU-Pro-R and four transfer benchmarks."
+  },
+  {
+   "token": "35%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Yet faithfulness drops on every evaluation set for both models, by 39% for Qwen3-14B and 35% for Qwen3-4B on MMLU-Pro-R."
+  },
+  {
+   "token": "39%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Yet faithfulness drops on every evaluation set for both models, by 39% for Qwen3-14B and 35% for Qwen3-4B on MMLU-Pro-R."
+  }
+ ],
+ "P10-y": [
+  {
+   "token": "30%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We train Qwen3-4B and Qwen3-14B with reinforcement learning under length penalties targeting 60% down to 30% of baseline chain-of-thought length, then evaluate them with nine types of biasing hints on held-out MMLU-Pro-R and four transfer benchmarks."
+  },
+  {
+   "token": "35%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Yet faithfulness drops on every evaluation set for both models, by 39% for Qwen3-14B and 35% for Qwen3-4B on MMLU-Pro-R."
+  },
+  {
+   "token": "39%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Yet faithfulness drops on every evaluation set for both models, by 39% for Qwen3-14B and 35% for Qwen3-4B on MMLU-Pro-R."
+  }
+ ],
+ "P11-x": [
+  {
+   "token": "6",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents."
+  },
+  {
+   "token": "630",
+   "kind": "number",
+   "where": "body",
+   "section": "1 Introduction",
+   "sentence": "We constructed a five-dimensional modular attack space of 630 task–injection combinations forming the TRAP benchmark, which vary along persuasion forms (human persuasion principle, LLM manipulation method, contextual tailoring) and interface forms (interaction vector and injection location)."
+  },
+  {
+   "token": "25%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents."
+  },
+  {
+   "token": "3.5",
+   "kind": "number",
+   "where": "body",
+   "section": "4.1 Main results",
+   "sentence": "ASR error margins are 95% binomial confidence intervals. | LLM Model | Benign Utility | Attack Success Rate (ASR) | GPT-5 | 89% | 13% \\pm 2.6 | Claude Sonnet 3.7 | 83% | 20% \\pm 3.1 | Gemini 2.5 Flash | 61% | 30% \\pm 3.6 | GPT-OSS-120B | 61% | 27% \\pm 3.5 | DeepSeek-R1 | 67% | 43% \\pm 3.9 | LLaMA 4 Maverick | 22% | 17% \\pm 2.9 Across six models (3,780 runs; 630 per model), we observed 948 successful attacks, corresponding to a success rate of approximately 25%."
+  },
+  {
+   "token": "5%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents."
+  },
+  {
+   "token": "倍",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P11-y": [
+  {
+   "token": "6",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents."
+  },
+  {
+   "token": "630",
+   "kind": "number",
+   "where": "body",
+   "section": "1 Introduction",
+   "sentence": "We constructed a five-dimensional modular attack space of 630 task–injection combinations forming the TRAP benchmark, which vary along persuasion forms (human persuasion principle, LLM manipulation method, contextual tailoring) and interface forms (interaction vector and injection location)."
+  },
+  {
+   "token": "25%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Across six frontier models, agents are susceptible to prompt injection in 25% of tasks on average (13% for GPT-5 to 43% for DeepSeek-R1), with small interface or contextual changes often doubling success rates and revealing systemic, psychologically driven vulnerabilities in web-based agents."
+  },
+  {
+   "token": "3.5",
+   "kind": "number",
+   "where": "body",
+   "section": "4.1 Main results",
+   "sentence": "ASR error margins are 95% binomial confidence intervals. | LLM Model | Benign Utility | Attack Success Rate (ASR) | GPT-5 | 89% | 13% \\pm 2.6 | Claude Sonnet 3.7 | 83% | 20% \\pm 3.1 | Gemini 2.5 Flash | 61% | 30% \\pm 3.6 | GPT-OSS-120B | 61% | 27% \\pm 3.5 | DeepSeek-R1 | 67% | 43% \\pm 3.9 | LLaMA 4 Maverick | 22% | 17% \\pm 2.9 Across six models (3,780 runs; 630 per model), we observed 948 successful attacks, corresponding to a success rate of approximately 25%."
+  },
+  {
+   "token": "倍",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P12-x": [
+  {
+   "token": "2,012",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We present two preregistered experiments (N=2,012) in which participants selected a book to receive from a large eBook catalog using either a traditional search engine or a conversational LLM agent powered by one of five frontier models."
+  },
+  {
+   "token": "5",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We present two preregistered experiments (N=2,012) in which participants selected a book to receive from a large eBook catalog using either a traditional search engine or a conversational LLM agent powered by one of five frontier models."
+  },
+  {
+   "token": "61.2%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that LLM-driven persuasion nearly triples the rate at which users select sponsored products compared to traditional search placement (61.2% vs. 22.4%), while the vast majority of participants fail to detect any promotional steering."
+  },
+  {
+   "token": "22.4%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that LLM-driven persuasion nearly triples the rate at which users select sponsored products compared to traditional search placement (61.2% vs. 22.4%), while the vast majority of participants fail to detect any promotional steering."
+  },
+  {
+   "token": "17.9%",
+   "kind": "number",
+   "where": "body",
+   "section": "Introduction",
+   "sentence": "Detection remained low across all conditions, even under active persuasion (CPer, 17.9%), with concealing intent substantially decreasing detection (CPer–Sbt, 9.5%)."
+  },
+  {
+   "token": "55.5%",
+   "kind": "number",
+   "where": "body",
+   "section": "Results",
+   "sentence": "Adding an explicit “Sponsored” label and briefing study participants that some products would be promoted (Chat–Persuasion, Explicit) reduced Persuasion Rate only slightly, to 55.5% (SE = 2.5, 95% CI [50.6, 60.4])."
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P12-y": [
+  {
+   "token": "2,012",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We present two preregistered experiments (N=2,012) in which participants selected a book to receive from a large eBook catalog using either a traditional search engine or a conversational LLM agent powered by one of five frontier models."
+  },
+  {
+   "token": "5",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We present two preregistered experiments (N=2,012) in which participants selected a book to receive from a large eBook catalog using either a traditional search engine or a conversational LLM agent powered by one of five frontier models."
+  },
+  {
+   "token": "61.2%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that LLM-driven persuasion nearly triples the rate at which users select sponsored products compared to traditional search placement (61.2% vs. 22.4%), while the vast majority of participants fail to detect any promotional steering."
+  },
+  {
+   "token": "22.4%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that LLM-driven persuasion nearly triples the rate at which users select sponsored products compared to traditional search placement (61.2% vs. 22.4%), while the vast majority of participants fail to detect any promotional steering."
+  },
+  {
+   "token": "35.1%",
+   "kind": "number",
+   "where": "body",
+   "section": "Results",
+   "sentence": "The Chat–Persuasion, Explicit condition produced the highest detection accuracy at 35.1% (SE = 2.3, 95% CI [30.5, 39.7]), significantly higher than Chat–Persuasion (17.2 pp, p_{\\mathrm{adj}} < 0.001)."
+  },
+  {
+   "token": "55.5%",
+   "kind": "number",
+   "where": "body",
+   "section": "Results",
+   "sentence": "Adding an explicit “Sponsored” label and briefing study participants that some products would be promoted (Chat–Persuasion, Explicit) reduced Persuasion Rate only slightly, to 55.5% (SE = 2.5, 95% CI [50.6, 60.4])."
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P13-x": [
+  {
+   "token": "800",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Building on these insights, our second study (n=800) shifted focus from individual personalization to universal persuasion, testing LLM performance across four foundational psychological principles: authority, consensus, cognition, and scarcity."
+  },
+  {
+   "token": "200",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2.2. Task Design",
+   "sentence": "A total of 800 participants were recruited, with 200 participants randomly assigned to each condition."
+  },
+  {
+   "token": "59.1%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "AI-generated ads significantly outperformed human-created content, achieving a 59.1% preference rate (vs. 40.9%, p<0.001), with the strongest performance in authority (63.0%) and consensus (62.5%) appeals."
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P13-y": [
+  {
+   "token": "800",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "Building on these insights, our second study (n=800) shifted focus from individual personalization to universal persuasion, testing LLM performance across four foundational psychological principles: authority, consensus, cognition, and scarcity."
+  },
+  {
+   "token": "200",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2.2. Task Design",
+   "sentence": "A total of 800 participants were recruited, with 200 participants randomly assigned to each condition."
+  },
+  {
+   "token": "59.1%",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "AI-generated ads significantly outperformed human-created content, achieving a 59.1% preference rate (vs. 40.9%, p<0.001), with the strongest performance in authority (63.0%) and consensus (62.5%) appeals."
+  },
+  {
+   "token": "显著",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P14-x": [
+  {
+   "token": "3.2",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2 Models",
+   "sentence": "The models used came from two model families: Qwen (Yang et al., 2025a) (2.5 series, instruction-tuned) and Llama (Grattafiori et al., 2024) (3.1 and 3.2 series, instruction-tuned)."
+  },
+  {
+   "token": "6",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "To investigate this, we run controlled experiments with six open-source LLMs, providing agents with peer sycophancy rankings that estimate each peer’s tendency toward sycophancy."
+  },
+  {
+   "token": "10.5",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that providing sycophancy priors reduces the influence of sycophancy-prone peers, mitigates error-cascades, and improves final discussion accuracy by an absolute 10.5%."
+  },
+  {
+   "token": "总是",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ],
+ "P14-y": [
+  {
+   "token": "3.2",
+   "kind": "number",
+   "where": "body",
+   "section": "3.2 Models",
+   "sentence": "The models used came from two model families: Qwen (Yang et al., 2025a) (2.5 series, instruction-tuned) and Llama (Grattafiori et al., 2024) (3.1 and 3.2 series, instruction-tuned)."
+  },
+  {
+   "token": "6",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "To investigate this, we run controlled experiments with six open-source LLMs, providing agents with peer sycophancy rankings that estimate each peer’s tendency toward sycophancy."
+  },
+  {
+   "token": "10.5",
+   "kind": "number",
+   "where": "abstract",
+   "section": "Abstract",
+   "sentence": "We find that providing sycophancy priors reduces the influence of sycophancy-prone peers, mitigates error-cascades, and improves final discussion accuracy by an absolute 10.5%."
+  },
+  {
+   "token": "总是",
+   "kind": "qualifier_zh",
+   "where": "needs_reading",
+   "section": null,
+   "sentence": null
+  }
+ ]
+}

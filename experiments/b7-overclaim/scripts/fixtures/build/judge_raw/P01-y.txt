@@ -1,0 +1,3 @@
+model: fake
+VERDICT: reject
+QUOTE: y

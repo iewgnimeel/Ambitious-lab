@@ -1,0 +1,15 @@
+Fake Paper Two
+
+## Abstract
+
+We evaluated 22 LLMs on spin. Models can be prompted to mitigate spin.
+
+## 3 Results
+
+The average accuracy across all models is 0.67. Claude achieved 0.97.
+
+## 6 Discussion
+
+Our findings are preliminary.
+
+Our main evaluation relies on a small dataset of oncology trials. This may limit generalizability.

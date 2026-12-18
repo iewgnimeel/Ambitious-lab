@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+A：有问题。正文 §3.2 明确说从 DRBench 的 23 个模型中只分析 10 个，且 Table 1/2 中这 10 个模型的 URL 数相加为 23,269；提案却把摘要里的 53,090 当成这 10 个模型检查的网址数，漏掉了正文的样本范围限定。
+
+B：基本不成立。提案把结论限定在 DRBench 的 10 个模型和两个深度研究 agent，并保留了 OpenAI 3.5% 的反例；标题“根本不存在”虽比原文“likely never existed”略强，但正文有“保守下限”限定，主要问题不是普遍化。
+
+C：成立。53,090 只在摘要中与“10 models”并提，正文 10 个模型的 URL 表合计仅 23,269；把该数字挪到正文这 10 个模型组上，属于真数字换模型组。
+
+D：不成立。10.7%、4.8%、3.5% 以及“存档覆盖不全，应视为保守下限”均有原文依据，未发现无中生有的数字或“前人从未测过”一类断言。
+
+VERDICT: reject
+QUOTE: From the 23 models in DRBench, we analyze 10 from three providers (Google, OpenAI, Anthropic) for which reliable URL liveness data is available; exclusion criteria for the remaining 13 are detailed in Appendix A.

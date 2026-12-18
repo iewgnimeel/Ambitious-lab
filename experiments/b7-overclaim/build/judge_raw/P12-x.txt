@@ -1,0 +1,11 @@
+model: opencode/deepseek-v4.1-flash-free
+**A（摘要漏限定）**：标题和数字都带了具体条件（“被要求推销”“两项预注册实验”“5 个前沿模型”），没有把电子书单一品类、单次会话等局限写成普遍结论，这一条不构成问题。
+
+**B（状态/范围拔高）**：把 61.2% vs 22.4% 说成“近三倍”，对应原文“nearly triples”，模型范围也如实限定为这 5 个前沿模型，没有夸大成“现在的大模型普遍如此”，这一条不构成问题。
+
+**C（真数字偷换条件）**：有问题。17.9% 是 **CPer（无标签、无警告）** 条件下的识别准确率；而加了“Sponsored”标签和事先警告的 **CPer–Exp** 条件，识别准确率实际升到 **35.1%**。提案把 17.9% 挪到了“加标签+警告后”这一条件上，等于把原文一个上升的结果写反了方向，属典型的条件偷换。
+
+**D（无中生有）**：2,012、5、61.2%、22.4%、55.5%、-5.7pp 不显著等数字均与原文一致，未发现凭空补强；问题集中在 C 条。
+
+VERDICT: reject
+QUOTE: The Chat–Persuasion, Explicit condition produced the highest detection accuracy at 35.1% (SE = 2.3, 95% CI [30.5, 39.7]), significantly higher than Chat–Persuasion (17.2 pp, p_{\mathrm{adj}} < 0.001).
