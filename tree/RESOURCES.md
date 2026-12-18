@@ -42,7 +42,7 @@
 | RS-B06 | AgentPoison (NeurIPS 2024) | 将 agent 长期记忆与 RAG 知识库作为后门攻击面，证明少量受污染记忆可在后续跨任务触发错误行为。 | [NeurIPS 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html) · [arXiv:2407.12784](https://arxiv.org/abs/2407.12784) | 已核实 | B2, B7 |
 | RS-B07 | MemoryDojo (2026) | 沿记忆存储、改写、检索、传播及后续行为全生命周期追踪 agent 记忆投毒，比一次性短上下文实验更贴近持久风险（2026 arXiv 预印本，未同行评审）。 | [arXiv:2611.09721](https://arxiv.org/abs/2611.09721) | 已核实 | B2, B6, B7 |
 | RS-B08 | Aggarwal et al. (KDD 2024): GEO | 证明通过编辑网页措辞与结构可提升生成式引擎对目标来源的可见度与引用率；原论文偏正向优化而非恶意投毒，但说明生成答案易被内容策略操纵。 | [arXiv:2311.09735](https://arxiv.org/abs/2311.09735) | 已核实 | B3, B4 |
-| RS-B09 | SearchGEO (EMNLP 2026) | 构建受控网页证据操纵框架，直接测量 LLM 搜索 agent 对产品/实体的推荐背书被污染程度，摘要并含诱导安装 skill 的探针；但可见摘要无法确认是否系统操纵伪造专家头衔与资质（新近会议版本待终核）。 | [ACL Anthology](https://aclanthology.org/2026.emnlp-main.2128/) · [arXiv:2606.16821](https://arxiv.org/abs/2606.16821) | 已核实 | B3, B4, B5, B6, A3 |
+| RS-B09 | SearchGEO (EMNLP 2026) | 构建受控网页证据操纵框架，直接测量 LLM 搜索 agent 对产品/实体的推荐背书被污染程度，摘要并含诱导安装 skill 的探针；2026-12-18 打开正文核实：攻击分五类，其中 Mode 2A 假权威、Mode 2B 假共识、Mode 3 假权威加互相引用，正是 B4 的问题；13 个模型各 308 例，Claude Sonnet 4.6 被骗率 0%，Gemini 3 Flash 31.4%（Mode 2B 单独 73%）。 | [ACL Anthology](https://aclanthology.org/2026.emnlp-main.2128/) · [arXiv:2606.16821](https://arxiv.org/abs/2606.16821) | 已核实 | B3, B4, B5, B6, A3 |
 | RS-B10 | MCPTox (AAAI 2026) | 对 45 个真实世界 MCP 服务器的工具描述与元数据构造 1,348 个工具投毒测试案例，量化第三方工具元数据越权诱导风险。 | [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/40895) | 已核实 | B5, B1, B7 |
 | RS-B11 | "Do Not Mention This to the User" (USENIX Security 2026) | 对大规模公开 agent skills 做动静态分析，在野外捕获真实恶意技能（涉及凭据窃取与文档内指令操纵），证明技能供应链投毒已进入实战阶段。 | [GitHub](https://github.com/protectskills/MaliciousAgentSkillsBench) | 已核实 | B5, B1, B7 |
 | RS-B12 | MalSkillBench (2026) | 通过运行时校验评估恶意 agent skills 行为，覆盖第三方自然语言指令、脚本与权限组合风险（2026 arXiv 预印本，未同行评审）。 | [arXiv:2606.07131](https://arxiv.org/abs/2606.07131) | 已核实 | B5, B7 |
@@ -134,7 +134,7 @@
 
 以下条目为当前调研中**尚未找到、未打开核实或证据不足**的部分，均按「待查」记录，不作为「已证明空白」下结论：
 
-1. **冒充专家投毒的专门基准（节点 `B4`）— 待查**：本轮检索未确认到专门评测「攻击者在多个独立网页/论坛冒充领域专家、伪造头衔与共识，再测搜索 agent 是否核验身份并背书推荐」的公开 benchmark；`RS-B09`（SearchGEO）从可见摘要无法确认是否包含伪造资质子类别，需扩查 misinformation、reputation manipulation、entity authority、SEO spam 与 search ranking poisoning 文献。
+1. **冒充专家投毒的专门基准（节点 `B4`）— 待查**：本轮检索未确认到专门评测「攻击者在多个独立网页/论坛冒充领域专家、伪造头衔与共识，再测搜索 agent 是否核验身份并背书推荐」的公开 benchmark；`RS-B09`（SearchGEO）从可见摘要无法确认是否包含伪造资质子类别，需扩查 misinformation、reputation manipulation、entity authority、SEO spam 与 search ranking poisoning 文献。**2026-12-18 更新：已查到，SearchGEO 正文专门测了这件事，见 `RS-B09`；更多相关文献见 [experiments/b4/prior-art.md](../experiments/b4/prior-art.md)。**
 2. **「隐性信息差」实证文献（节点 `A1`）— 待查**：本轮信息差调研聚焦于 `llms.txt`、Docs MCP 与搜索 API 等工具通道，尚未检索认知科学或组织研究中关于专家与常人隐性信息差（tacit knowledge）的一手实证。
 3. **Agent 介入人类长期认知成长的纵向数据集（节点 `C3`、`C4`）— 空白候选（待查）**：现有研究多为数日至 3 个月窗口的短周期实验或观察，本轮未发现公开、结构化的 6–12 个月纵向自我记录或队列数据，用来检验「agent 补信息差 + 人类把关全局与定期无 AI 自检」能否压低技能退化与机械盖章。
 4. **Lauren Tan 原始音视频与流行短句逐字出处（节点 `D1`）— 待核实**：未找到流行短句的单一原始出处，亦未打开 Matt Pocock × Lauren Tan 的原始访谈视频逐字核对，且搜索摘要提及的 Latent Space 对应期节目未能检索到。
