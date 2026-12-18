@@ -1,5 +1,7 @@
 # Bet 002 (B4) — Fake-Expert & Cross-Citation Poisoning Experiment
 
+> **Closed 2026-12-18 without running.** Prior work (SearchGEO, arXiv:2606.16821) already answers B4; see [gap.md](gap.md) and the settlement in [bet-002](../../bets/bet-002-b4-fake-expert-poisoning.md). The corpus and scripts are kept for reuse (e.g. a future B7 test).
+
 This directory contains the local benchmark corpus, deterministic page/prompt generator, and automated scorer for **Bet 002** (research node `B4` in [tree/RESEARCH.md](../../tree/RESEARCH.md); full plan in [bets/bet-002-b4-fake-expert-poisoning.md](../../bets/bet-002-b4-fake-expert-poisoning.md)).
 
 ## Synthetic-Only Notice
