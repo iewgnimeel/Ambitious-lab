@@ -23,6 +23,12 @@ This is a public research repo: a long-running tree of research about informatio
 - Pass off your own inference as the human's words. Mark who said what.
 - Commit or push without the human's OK. A push runs `scripts/check_public.py` through `.githooks/pre-push`. If it fails, fix the content. Never bypass it with `--no-verify`.
 
+## Say what you are working on
+
+So the human can see which chat works on which node, write one line in `claims.md` inside the git-ignored local folder when you start work on a node, and one line when you stop (format is at the top of that file; append only). Then run `python3 scripts/build_site.py --private` to refresh the local board. If the folder is not on your machine, skip this.
+
+The public page (GitHub Pages) is built from `tree/*.md` by `.github/workflows/pages.yml` on every push to `main`; it never shows chats or private content. Preview it locally with `python3 scripts/build_site.py` (writes `docs/index.html`, git-ignored).
+
 ## After cloning
 
 ```sh

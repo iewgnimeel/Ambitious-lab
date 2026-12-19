@@ -1,0 +1,31 @@
+# Privacy gate + page build on every branch and PR. Never deploys.
+# The deploy itself stays in pages.yml (push to main only).
+# DENY_TERMS (repo secret, optional): custom words that must never appear in a public file,
+# one per line; written to the git-ignored deny list that scripts/check_public.py reads.
+# Fork PRs do not receive secrets, so the custom list is skipped there.
+name: checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          DENY_TERMS: ${{ secrets.DENY_TERMS }}
+        run: |
+          d="private"
+          mkdir -p "$d"
+          printf '%s\n' "$DENY_TERMS" > "$d/deny_terms.txt"
+      - run: python3 scripts/check_public.py
+      - run: python3 scripts/build_site.py
