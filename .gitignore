@@ -2,3 +2,8 @@ private/
 __pycache__/
 experiments/b7-overclaim/papers/html/
 docs/
+# Paper full texts and prompts that embed them stay local; see experiments/b7-overclaim/papers/README.md
+experiments/b7-overclaim/papers/*.txt
+experiments/b7-overclaim/build/judge_prompts/
+experiments/b7-overclaim/ood/papers/*.txt
+experiments/b7-overclaim/ood/build/judge_prompts/
